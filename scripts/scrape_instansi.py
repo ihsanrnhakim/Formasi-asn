@@ -176,6 +176,25 @@ def main():
     sscasn_by_name = {item["nama"]: item for item in sscasn_list}
     registry_by_name = {item["nama"]: item for item in registry}
 
+    out_path = os.path.join(DATA_DIR, "instansi_enriched.json")
+    existing_logos = {}
+    if os.path.exists(out_path):
+        try:
+            with open(out_path, "r", encoding="utf-8") as f:
+                for item in json.load(f):
+                    if item.get("logo_url"):
+                        existing_logos[item["nama"]] = item["logo_url"]
+        except Exception:
+            pass
+    # Also scan dist/logos and public/logos by slug so cached logos are never lost
+    slug_logos = {}
+    for ldir in (os.path.join(BASE_DIR, "dist", "logos"), os.path.join(BASE_DIR, "public", "logos")):
+        if os.path.isdir(ldir):
+            for fn in os.listdir(ldir):
+                stem, _ = os.path.splitext(fn)
+                if stem not in slug_logos:
+                    slug_logos[stem] = f"/logos/{fn}"
+
     # Ensure every SSCASN instansi is represented
     all_entries = list(registry)
     for name in sscasn_by_name:
@@ -202,12 +221,14 @@ def main():
         sscasn_data = sscasn_by_name.get(name)
         web_data = scraped_map.get(name, {})
 
+        logo_url = existing_logos.get(name) or slug_logos.get(slugify(name))
         if sscasn_data:
             merged = {
                 **sscasn_data,
                 "kategori": entry.get("kategori", "Instansi"),
                 "status_sscasn": "Tersedia di SSCASN",
                 "website": web_data,
+                "logo_url": logo_url,
             }
         else:
             merged = {
@@ -231,6 +252,7 @@ def main():
                 "butuh_str_rows": 0,
                 "sample_persyaratan": [],
                 "website": web_data,
+                "logo_url": logo_url,
             }
         enriched.append(merged)
 

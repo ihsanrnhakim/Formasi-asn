@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-12-01",
-  "scraped_at": "2026-12-03T02:30:08.987159+00:00",
+  "as_of": "2026-12-02",
+  "scraped_at": "2026-12-03T03:11:23.174741+00:00",
   "source_label": "Statistik Resmi BKN (via CNBC Indonesia)",
-  "source_url": "https://www.cnbcindonesia.com/news/20261201164912-4-790195/297061-orang-sudah-daftar-cpns-2026-terbanyak-di-instansi-ini",
+  "source_url": "https://www.cnbcindonesia.com/news/20261201215110-4-790277/5-hari-masa-pendaftaran-cpns-2026-instansi-ini-masih-sepi-pelamar",
   "granularity_note": "BKN hanya merilis statistik jumlah pelamar & submit per instansi, bukan per formasi/jabatan spesifik.",
   "total_pelamar": 297061,
   "total_submit": 65389,

@@ -7,7 +7,9 @@ from datetime import datetime, timezone
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(BASE_DIR, "data")
 
-ARTICLE_URL = "https://www.cnbcindonesia.com/news/20261201164912-4-790195/297061-orang-sudah-daftar-cpns-2026-terbanyak-di-instansi-ini"
+TAG_URL = "https://www.cnbcindonesia.com/tag/cpns-2026"
+FALLBACK_ARTICLE_URL = "https://www.cnbcindonesia.com/news/20261201164912-4-790195/297061-orang-sudah-daftar-cpns-2026-terbanyak-di-instansi-ini"
+HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
 
 # Verified BKN official snapshot per 1 Desember 2026 (from BKN via CNBC Indonesia)
 VERIFIED_SNAPSHOT = {
@@ -39,12 +41,34 @@ VERIFIED_SNAPSHOT = {
 }
 
 
-def parse_from_cnbc() -> dict:
-    req = urllib.request.Request(ARTICLE_URL, headers={"User-Agent": "Mozilla/5.0"})
-    html = urllib.request.urlopen(req, timeout=15).read().decode("utf-8", errors="replace")
-    html = re.sub(r"<script.*?</script>", "", html, flags=re.S)
-    html = re.sub(r"<style.*?</style>", "", html, flags=re.S)
-    text = re.sub(r"<[^>]+>", "\n", html)
+def fetch_text(url: str) -> str:
+    req = urllib.request.Request(url, headers=HEADERS)
+    return urllib.request.urlopen(req, timeout=15).read().decode("utf-8", errors="replace")
+
+
+def discover_candidate_urls() -> list[str]:
+    candidates = []
+    try:
+        html = fetch_text(TAG_URL)
+        links = re.findall(r"https://www\.cnbcindonesia\.com/news/\d+-[0-9-]+/[a-z0-9-]+", html)
+        for u in links:
+            if u not in candidates and any(k in u for k in ("pelamar", "daftar", "submit", "instansi", "sepi", "terbanyak")):
+                candidates.append(u)
+    except Exception as e:
+        print(f"Tag discovery warning: {e}")
+    if FALLBACK_ARTICLE_URL not in candidates:
+        candidates.append(FALLBACK_ARTICLE_URL)
+    return candidates[:10]
+
+
+def parse_article(url: str):
+    html = fetch_text(url)
+    m_date = re.search(r'"datePublished"\s*:\s*"(\d{4}-\d{2}-\d{2})', html)
+    pub_date = m_date.group(1) if m_date else datetime.now(timezone.utc).strftime("%Y-%m-%d")
+
+    cleaned = re.sub(r"<script.*?</script>", "", html, flags=re.S)
+    cleaned = re.sub(r"<style.*?</style>", "", cleaned, flags=re.S)
+    text = re.sub(r"<[^>]+>", "\n", cleaned)
     lines = [l.strip() for l in text.splitlines() if l.strip()]
 
     parsed = {}
@@ -57,45 +81,78 @@ def parse_from_cnbc() -> dict:
                 pel = int(m_pel.group(1).replace(".", ""))
                 sub = int(m_sub.group(1).replace(".", ""))
                 parsed[inst_name] = {"pelamar": pel, "submit": sub}
-    return parsed
+    return pub_date, parsed
 
 
 def main():
-    try:
-        live_parsed = parse_from_cnbc()
-        print(f"Parsed {len(live_parsed)} instansi from CNBC/BKN live article.")
-    except Exception as e:
-        print(f"Live fetch warning ({e}), using verified snapshot.")
-        live_parsed = {}
+    out_path = os.path.join(DATA_DIR, "pelamar_stats.json")
+    prev_total = 0
+    prev_map = {}
+    prev_as_of = "2026-12-01"
+    prev_url = FALLBACK_ARTICLE_URL
 
-    # Normalize case-insensitive lookup against SSCASN instansi names
-    lower_live = {k.lower(): v for k, v in live_parsed.items()}
+    if os.path.exists(out_path):
+        try:
+            with open(out_path, "r", encoding="utf-8") as f:
+                prev = json.load(f)
+                prev_total = prev.get("total_pelamar", 0)
+                prev_map = prev.get("per_instansi", {})
+                prev_as_of = prev.get("as_of", prev_as_of)
+                prev_url = prev.get("source_url", prev_url)
+        except Exception:
+            pass
+
+    best_parsed = {}
+    best_url = prev_url
+    best_date = prev_as_of
+
+    for url in discover_candidate_urls():
+        try:
+            pub_date, parsed = parse_article(url)
+            total_found = sum(v["pelamar"] for v in parsed.values())
+            print(f"Checked {url.split('/')[-1][:45]} -> {len(parsed)} instansi, {total_found} pelamar ({pub_date})")
+            if len(parsed) >= 18 and total_found >= sum(v["pelamar"] for v in best_parsed.values()):
+                best_parsed = parsed
+                best_url = url
+                best_date = pub_date
+                break
+        except Exception as e:
+            print(f"Skip {url}: {e}")
+
+    base_map = prev_map if len(prev_map) >= 22 else VERIFIED_SNAPSHOT
+    lower_live = {k.lower(): v for k, v in best_parsed.items()}
     final_map = {}
-    for inst_name, fallback_vals in VERIFIED_SNAPSHOT.items():
+    for inst_name, fallback_vals in base_map.items():
         vals = lower_live.get(inst_name.lower(), fallback_vals)
         final_map[inst_name] = vals
 
     total_pelamar = sum(v["pelamar"] for v in final_map.values())
     total_submit = sum(v["submit"] for v in final_map.values())
 
+    # Guard against accidental regression to older/smaller snapshot
+    if prev_total > total_pelamar and len(prev_map) >= 22:
+        final_map = prev_map
+        total_pelamar = prev_total
+        total_submit = sum(v["submit"] for v in final_map.values())
+        best_date = prev_as_of
+        best_url = prev_url
+
     output = {
-        "as_of": "2026-12-01",
+        "as_of": best_date,
         "scraped_at": datetime.now(timezone.utc).isoformat(),
         "source_label": "Statistik Resmi BKN (via CNBC Indonesia)",
-        "source_url": ARTICLE_URL,
+        "source_url": best_url,
         "granularity_note": "BKN hanya merilis statistik jumlah pelamar & submit per instansi, bukan per formasi/jabatan spesifik.",
         "total_pelamar": total_pelamar,
         "total_submit": total_submit,
         "per_instansi": final_map,
     }
 
-    out_path = os.path.join(DATA_DIR, "pelamar_stats.json")
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
 
-    print(f"Saved pelamar stats: {total_pelamar} pelamar, {total_submit} submit across {len(final_map)} instansi -> {out_path}")
+    print(f"Saved pelamar stats: {total_pelamar} pelamar, {total_submit} submit across {len(final_map)} instansi (as_of={best_date})")
 
 
 if __name__ == "__main__":
     main()
-
