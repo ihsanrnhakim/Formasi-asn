@@ -1,0 +1,33 @@
+{
+  "name": "formasi-asn",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "server": "node server/index.js",
+    "start": "backend-rs\\target\\release\\formasi-asn-backend.exe",
+    "start:node": "node server/index.js",
+    "rust:build": "cd backend-rs && cargo build --release",
+    "rust:scrape": "backend-rs\\target\\release\\formasi-asn-backend.exe scrape",
+    "scrape:sscasn": "python scripts/scrape_sscasn.py",
+    "scrape:instansi": "python scripts/scrape_instansi.py",
+    "scrape:pelamar": "python scripts/scrape_pelamar.py",
+    "scrape:logos": "python scripts/fetch_logos.py",
+    "scrape:all": "python scripts/scrape_sscasn.py && python scripts/scrape_instansi.py && python scripts/scrape_pelamar.py && python scripts/fetch_logos.py"
+  },
+  "dependencies": {
+    "compression": "^1.8.0",
+    "express": "^5.1.0",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.7",
+    "@vitejs/plugin-react": "^4.4.1",
+    "tailwindcss": "^4.1.7",
+    "vite": "^6.3.5"
+  }
+}

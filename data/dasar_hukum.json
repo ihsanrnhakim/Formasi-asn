@@ -1,0 +1,89 @@
+[
+  {
+    "event_id": "01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
+    "event_nama": "Seleksi CASN Nasional 2026",
+    "dasar_hukum": [
+      {
+        "id": "01a21295-f3b6-70cd-8911-2c71f600aaac",
+        "nama": "Peraturan Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi Republik Indonesia Nomor 18 Tahun 2026",
+        "tentang": null,
+        "tanggal": "2026-11-16",
+        "pdf_url": "https://api-rekrutmen.bkn.go.id/upload/dasar-hukum/01a21295-f3aa-702b-9a1c-d0427b961fc2.pdf"
+      },
+      {
+        "id": "01a212a0-452d-708c-b09b-a2d142a9df97",
+        "nama": "Keputusan Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi Republik Indonesia Nomor 674 Tahun 2026",
+        "tentang": "Peraturan",
+        "tanggal": "2026-11-19",
+        "pdf_url": "https://api-rekrutmen.bkn.go.id/upload/dasar-hukum/01a212a0-4525-70cb-a960-d4a143b06283.pdf"
+      }
+    ]
+  },
+  {
+    "event_id": "019f7df4-7812-7013-9fac-fe0a8514d698",
+    "event_nama": "Seleksi Sekolah Kedinasan",
+    "dasar_hukum": [
+      {
+        "id": "019f7ded-e352-7070-bdc1-7ba4004aa53e",
+        "nama": "Peraturan Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi Republik Indonesia Nomor 13 Tahun 2026",
+        "tentang": "Penerimaan Peserta Didik Sekolah Kedinasan",
+        "tanggal": "2026-07-16",
+        "pdf_url": "https://api-rekrutmen.bkn.go.id/upload/dasar-hukum/019f7ded-e337-7096-9a4f-3fd7e2973cf8.pdf"
+      },
+      {
+        "id": "01a01819-91dd-707e-a329-78783817f2e8",
+        "nama": "KEPUTUSAN MENTERI PENDAYAGUNAAN APARATUR NEGARA DAN REFORMASI BIROKRASI REPUBLIK INDONESIA NOMOR 406 TAHUN 2026",
+        "tentang": "NILAI AMBANG BATAS SELEKSI KOMPETENSI DASAR\r\nSELEKSI PENERIMAAN PESERTA DIDIK SEKOLAH KEDINASAN\r\nTAHUN ANGGARAN 2026",
+        "tanggal": "2026-07-27",
+        "pdf_url": "https://api-rekrutmen.bkn.go.id/upload/dasar-hukum/01a01819-91d2-701a-9868-0c7f25b74a45.pdf"
+      }
+    ]
+  },
+  {
+    "event_id": "01a10b29-e7be-70f1-bf52-9abbb8d40000",
+    "event_nama": "Seleksi CASN Guru Agama Sekolah Rakyat 2026",
+    "dasar_hukum": [
+      {
+        "id": "019ea5e7-1f5e-7017-9d17-dcf9dc6e1b5f",
+        "nama": "Peraturan Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi Republik Indonesia Nomor 6 Tahun 2024",
+        "tentang": "Pengadaan Pegawai Aparatur Sipil Negara",
+        "tanggal": "2024-07-18",
+        "pdf_url": "https://api-rekrutmen.bkn.go.id/upload/dasar-hukum/019ea5e7-1f52-7025-a727-0a6104749202.pdf"
+      },
+      {
+        "id": "01a10f70-ec55-7099-9e64-19b6f4f668cc",
+        "nama": "Keputusan Menteri Sosial Republik Indonesia Nomor 163/HUK/2026",
+        "tentang": "Pedoman Pelaksanaan Seleksi Pengadaan Pegawai Pemerintah Dengan Perjanjian Kerja Jabatan Fungsional Guru Pendidikan Agama Pada Sekolah Rakyat Melalui Pengadaan Tingkat Instansi",
+        "tanggal": "2026-09-24",
+        "pdf_url": "https://api-rekrutmen.bkn.go.id/upload/dasar-hukum/01a10f72-7e80-70eb-b334-2d2d1ef7a841.pdf"
+      }
+    ]
+  },
+  {
+    "event_id": "2a088b36-5cfe-40b5-ba85-331076b90411",
+    "event_nama": "Seleksi CASN Sekolah Rakyat 2026",
+    "dasar_hukum": [
+      {
+        "id": "019ea5e7-1f5e-7017-9d17-dcf9dc6e1b5f",
+        "nama": "Peraturan Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi Republik Indonesia Nomor 6 Tahun 2024",
+        "tentang": "Pengadaan Pegawai Aparatur Sipil Negara",
+        "tanggal": "2024-07-18",
+        "pdf_url": "https://api-rekrutmen.bkn.go.id/upload/dasar-hukum/019ea5e7-1f52-7025-a727-0a6104749202.pdf"
+      },
+      {
+        "id": "019ea5eb-73be-700f-b27b-0cf3e3523dc8",
+        "nama": "Keputusan Menteri Sosial Republik Indonesia Nomor 94/HUK/2026",
+        "tentang": "Pedoman Pelaksanaan Seleksi Pengadaan Pegawai Pemerintah Dengan Perjanjian Kerja Jabatan Fungsional Guru Pada Sekolah Rakyat",
+        "tanggal": "2026-06-02",
+        "pdf_url": "https://api-rekrutmen.bkn.go.id/upload/dasar-hukum/019fc634-1486-701c-be1a-c844874f10b4.pdf"
+      },
+      {
+        "id": "019ea5ec-feff-7088-b7e3-546d86650556",
+        "nama": "Keputusan Menteri Sosial Republik Indonesia Nomor 95/HUK/2026",
+        "tentang": "Pedoman Pelaksanaan Seleksi Pengadaan Pegawai Pemerintah Dengan Perjanjian Kerja Tenaga Kependidikan Pada Sekolah Rakyat",
+        "tanggal": "2026-06-02",
+        "pdf_url": "https://api-rekrutmen.bkn.go.id/upload/dasar-hukum/019ea5ec-fef6-7031-aad3-f0d6fbbc8bb1.pdf"
+      }
+    ]
+  }
+]

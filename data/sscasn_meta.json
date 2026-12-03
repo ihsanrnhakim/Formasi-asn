@@ -1,0 +1,37 @@
+{
+  "scraped_at": "2026-12-03T02:29:44.733872+00:00",
+  "source": "https://sscasn.bkn.go.id/daftar-formasi/",
+  "events": [
+    {
+      "event_id": "01a10b29-e7be-70f1-bf52-9abbb8d40000",
+      "nama_event": "Seleksi CASN Guru Agama Sekolah Rakyat 2026",
+      "total_formasi_rows": 258,
+      "total_kuota": 331,
+      "jenis_pengadaan": {
+        "PPPK Guru": 258
+      }
+    },
+    {
+      "event_id": "01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
+      "nama_event": "Seleksi CASN Nasional 2026",
+      "total_formasi_rows": 21429,
+      "total_kuota": 132498,
+      "jenis_pengadaan": {
+        "CPNS": 21429
+      }
+    },
+    {
+      "event_id": "2a088b36-5cfe-40b5-ba85-331076b90411",
+      "nama_event": "Seleksi CASN Sekolah Rakyat 2026",
+      "total_formasi_rows": 1754,
+      "total_kuota": 8180,
+      "jenis_pengadaan": {
+        "PPPK Guru": 1734,
+        "PPPK Teknis": 20
+      }
+    }
+  ],
+  "cpns_total_rows": 21429,
+  "cpns_total_kuota": 132498,
+  "cpns_instansi_count": 22
+}

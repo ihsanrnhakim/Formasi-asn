@@ -1,0 +1,2559 @@
+[
+  {
+    "nama": "Kementerian Kehutanan",
+    "slug": "kementerian-kehutanan",
+    "in_sscasn": true,
+    "total_formasi": 3782,
+    "total_kuota": 70000,
+    "jenis_formasi": {
+      "UMUM": 69274,
+      "PUTRA/PUTRI PAPUA": 700,
+      "PENYANDANG DISABILITAS": 26
+    },
+    "group_pendidikan": {
+      "SLTA": 26633,
+      "SLTA Kejuruan": 26671,
+      "S-1/Sarjana": 22526,
+      "Diploma III/Sarjana Muda": 20290,
+      "Profesi": 503,
+      "Diploma IV": 22171,
+      "S-2": 10
+    },
+    "top_jabatan": [
+      {
+        "nama": "Polisi Kehutanan Pemula",
+        "kuota": 21000,
+        "formasi_rows": 333
+      },
+      {
+        "nama": "Polisi Kehutanan Ahli Pertama",
+        "kuota": 21000,
+        "formasi_rows": 338
+      },
+      {
+        "nama": "Polisi Kehutanan Terampil",
+        "kuota": 18000,
+        "formasi_rows": 306
+      },
+      {
+        "nama": "Manggala Agni Pemula",
+        "kuota": 3825,
+        "formasi_rows": 275
+      },
+      {
+        "nama": "Manggala Agni Terampil",
+        "kuota": 1640,
+        "formasi_rows": 233
+      },
+      {
+        "nama": "PELATIH DAN PERAWAT SATWA LIAR",
+        "kuota": 1000,
+        "formasi_rows": 141
+      },
+      {
+        "nama": "Pengendali Ekosistem Hutan Ahli Pertama",
+        "kuota": 600,
+        "formasi_rows": 245
+      },
+      {
+        "nama": "Medik Veteriner Ahli Pertama",
+        "kuota": 500,
+        "formasi_rows": 120
+      },
+      {
+        "nama": "Pengendali Ekosistem Hutan Pemula",
+        "kuota": 400,
+        "formasi_rows": 294
+      },
+      {
+        "nama": "Penyuluh Kehutanan Pemula",
+        "kuota": 396,
+        "formasi_rows": 274
+      },
+      {
+        "nama": "Penyuluh Kehutanan Ahli Pertama",
+        "kuota": 394,
+        "formasi_rows": 283
+      },
+      {
+        "nama": "Penyuluh Kehutanan Terampil",
+        "kuota": 357,
+        "formasi_rows": 250
+      },
+      {
+        "nama": "Analis Sumber Daya Manusia Aparatur Ahli Pertama",
+        "kuota": 225,
+        "formasi_rows": 166
+      },
+      {
+        "nama": "Pengendali Ekosistem Hutan Terampil",
+        "kuota": 136,
+        "formasi_rows": 132
+      },
+      {
+        "nama": "Arsiparis Ahli Pertama",
+        "kuota": 102,
+        "formasi_rows": 86
+      }
+    ],
+    "unique_jabatan_count": 32,
+    "top_lokasi": [
+      {
+        "lokasi": "Kementerian Kehutanan",
+        "kuota": 70000
+      }
+    ],
+    "penghasilan_min": 2184000,
+    "penghasilan_max": 8500000,
+    "usia_min": 18,
+    "usia_max": 35,
+    "disabilitas_kuota": 26,
+    "butuh_str_rows": 5,
+    "sample_persyaratan": [
+      "Sertifikat Kompetensi bidang Pengendalian Kebakaran Hutan dan bidang kehutanan lainnya",
+      "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+      "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+      "Akta Kelahiran atau Surat Keterangan Lahir.",
+      "Surat keterangan dari Kepala Desa/Kepala Suku yang menyatakan bahwa Pelamar asli Papua.",
+      "Sertifikat Keterampilan BST/SCRB/SAT/AFF/RATING DEK"
+    ]
+  },
+  {
+    "nama": "Kementerian Kesehatan",
+    "slug": "kementerian-kesehatan",
+    "in_sscasn": true,
+    "total_formasi": 9922,
+    "total_kuota": 12612,
+    "jenis_formasi": {
+      "UMUM": 12612
+    },
+    "group_pendidikan": {
+      "Profesi": 8765,
+      "S-2": 2615,
+      "Diploma III/Sarjana Muda": 1437,
+      "S-1/Sarjana": 7,
+      "S-3/Doktor": 51,
+      "Diploma IV": 19
+    },
+    "top_jabatan": [
+      {
+        "nama": "Dokter Ahli Pertama - Dokter (Umum)",
+        "kuota": 4325,
+        "formasi_rows": 2424
+      },
+      {
+        "nama": "Dokter Gigi Ahli Pertama - Dokter Gigi (Umum)",
+        "kuota": 4161,
+        "formasi_rows": 4156
+      },
+      {
+        "nama": "Radiografer Terampil",
+        "kuota": 1329,
+        "formasi_rows": 1328
+      },
+      {
+        "nama": "Perawat Ahli Pertama",
+        "kuota": 275,
+        "formasi_rows": 5
+      },
+      {
+        "nama": "Dokter Ahli Pertama - Dokter Spesialis Anestesiologi dan Terapi Intensif",
+        "kuota": 262,
+        "formasi_rows": 207
+      },
+      {
+        "nama": "Dokter Ahli Pertama - Dokter Spesialis Jantung dan Pembuluh Darah",
+        "kuota": 243,
+        "formasi_rows": 218
+      },
+      {
+        "nama": "Dokter Ahli Pertama - Dokter Spesialis Penyakit Dalam",
+        "kuota": 243,
+        "formasi_rows": 183
+      },
+      {
+        "nama": "Dokter Ahli Pertama - Dokter Spesialis Anak",
+        "kuota": 219,
+        "formasi_rows": 157
+      },
+      {
+        "nama": "Dokter Ahli Pertama - Dokter Spesialis Bedah (Umum)",
+        "kuota": 214,
+        "formasi_rows": 174
+      },
+      {
+        "nama": "Dokter Ahli Pertama - Dokter Spesialis Obstetri dan Ginekologi",
+        "kuota": 199,
+        "formasi_rows": 161
+      },
+      {
+        "nama": "Dokter Ahli Pertama - Dokter Spesialis Saraf/Neurologi",
+        "kuota": 180,
+        "formasi_rows": 159
+      },
+      {
+        "nama": "Dokter Ahli Pertama - Dokter Spesialis Urologi",
+        "kuota": 158,
+        "formasi_rows": 154
+      },
+      {
+        "nama": "Dokter Ahli Pertama - Dokter Spesialis Radiologi",
+        "kuota": 150,
+        "formasi_rows": 141
+      },
+      {
+        "nama": "Dokter Ahli Pertama - Dokter Spesialis Patologi Klinik",
+        "kuota": 115,
+        "formasi_rows": 113
+      },
+      {
+        "nama": "Perawat Terampil",
+        "kuota": 85,
+        "formasi_rows": 5
+      }
+    ],
+    "unique_jabatan_count": 94,
+    "top_lokasi": [
+      {
+        "lokasi": "Kementerian Kesehatan",
+        "kuota": 12612
+      }
+    ],
+    "penghasilan_min": 6236300,
+    "penghasilan_max": 12714000,
+    "usia_min": 18,
+    "usia_max": 40,
+    "disabilitas_kuota": 0,
+    "butuh_str_rows": 9919,
+    "sample_persyaratan": [
+      "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+      "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;"
+    ]
+  },
+  {
+    "nama": "Kementerian Imigrasi dan Pemasyarakatan",
+    "slug": "kementerian-imigrasi-dan-pemasyarakatan",
+    "in_sscasn": true,
+    "total_formasi": 206,
+    "total_kuota": 10629,
+    "jenis_formasi": {
+      "UMUM": 10289,
+      "LULUSAN TERBAIK": 55,
+      "PENYANDANG DISABILITAS": 213,
+      "PUTRA/PUTRI PAPUA": 72
+    },
+    "group_pendidikan": {
+      "Diploma IV": 190,
+      "S-1/Sarjana": 2433,
+      "Diploma III/Sarjana Muda": 3834,
+      "Profesi": 657,
+      "S-2": 77,
+      "SLTA": 3627
+    },
+    "top_jabatan": [
+      {
+        "nama": "Pengaman Pemasyarakatan Pemula",
+        "kuota": 2680,
+        "formasi_rows": 2
+      },
+      {
+        "nama": "Pembina Keamanan Pemasyarakatan Ahli Pertama",
+        "kuota": 1031,
+        "formasi_rows": 29
+      },
+      {
+        "nama": "Pemeriksa Keimigrasian Pemula",
+        "kuota": 869,
+        "formasi_rows": 4
+      },
+      {
+        "nama": "Pranata Sumber Daya Manusia Aparatur Terampil",
+        "kuota": 864,
+        "formasi_rows": 32
+      },
+      {
+        "nama": "Pranata Keuangan APBN Terampil",
+        "kuota": 844,
+        "formasi_rows": 8
+      },
+      {
+        "nama": "Arsiparis Terampil",
+        "kuota": 843,
+        "formasi_rows": 5
+      },
+      {
+        "nama": "Pembimbing Kemasyarakatan Ahli Pertama",
+        "kuota": 585,
+        "formasi_rows": 2
+      },
+      {
+        "nama": "Analis Keimigrasian Ahli Pertama",
+        "kuota": 453,
+        "formasi_rows": 7
+      },
+      {
+        "nama": "Pranata Hubungan Masyarakat Terampil",
+        "kuota": 437,
+        "formasi_rows": 9
+      },
+      {
+        "nama": "Asisten Statistisi Terampil",
+        "kuota": 262,
+        "formasi_rows": 3
+      },
+      {
+        "nama": "Dokter Ahli Pertama",
+        "kuota": 243,
+        "formasi_rows": 3
+      },
+      {
+        "nama": "Perawat Terampil",
+        "kuota": 173,
+        "formasi_rows": 3
+      },
+      {
+        "nama": "Perawat Ahli Pertama",
+        "kuota": 163,
+        "formasi_rows": 3
+      },
+      {
+        "nama": "Apoteker Ahli Pertama",
+        "kuota": 130,
+        "formasi_rows": 2
+      },
+      {
+        "nama": "PENGOLAH DATA DAN INFORMASI",
+        "kuota": 128,
+        "formasi_rows": 3
+      }
+    ],
+    "unique_jabatan_count": 64,
+    "top_lokasi": [
+      {
+        "lokasi": "UPT Imigrasi dan Pemasyarakatan 1",
+        "kuota": 6537
+      },
+      {
+        "lokasi": "UPT Imigrasi dan Pemasyarakatan 3",
+        "kuota": 1560
+      },
+      {
+        "lokasi": "UPT Imigrasi dan Pemasyarakatan 2",
+        "kuota": 1401
+      },
+      {
+        "lokasi": "UPT Imigrasi dan Pemasyarakatan 5",
+        "kuota": 327
+      },
+      {
+        "lokasi": "Kantor Wilayah Imigrasi dan Pemasyarakatan 1",
+        "kuota": 287
+      },
+      {
+        "lokasi": "Kantor Wilayah Imigrasi dan Pemasyarakatan 5",
+        "kuota": 89
+      },
+      {
+        "lokasi": "Unit Pusat 1",
+        "kuota": 80
+      },
+      {
+        "lokasi": "UPT Imigrasi dan Pemasyarakatan 4",
+        "kuota": 51
+      },
+      {
+        "lokasi": "Kantor Wilayah Imigrasi dan Pemasyarakatan 2",
+        "kuota": 42
+      },
+      {
+        "lokasi": "UPT Imigrasi dan Pemasyarakatan 16",
+        "kuota": 36
+      },
+      {
+        "lokasi": "UPT Imigrasi dan Pemasyarakatan 22",
+        "kuota": 34
+      },
+      {
+        "lokasi": "UPT Imigrasi dan Pemasyarakatan 21",
+        "kuota": 25
+      },
+      {
+        "lokasi": "UPT Imigrasi dan Pemasyarakatan 17",
+        "kuota": 23
+      },
+      {
+        "lokasi": "Kantor Wilayah Imigrasi dan Pemasyarakatan 3",
+        "kuota": 17
+      },
+      {
+        "lokasi": "UPT Imigrasi dan Pemasyarakatan 6",
+        "kuota": 16
+      }
+    ],
+    "penghasilan_min": 4941960,
+    "penghasilan_max": 8122400,
+    "usia_min": 18,
+    "usia_max": 35,
+    "disabilitas_kuota": 213,
+    "butuh_str_rows": 47,
+    "sample_persyaratan": [
+      "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+      "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+      "<b>Bukti predikat lulusan terbaik (cum laude)</b>; dan <b>Bukti akreditasi</b> perguruan tinggi <b>dan</b> program studi masing-masing <b>A/Unggul</b> pada saat tanggal kelulusan dari PDDikti/BAN-PT/LAM. Seluruh dokumen digabung dalam 1 (satu) file pdf.",
+      "Akta Kelahiran atau Surat Keterangan Lahir.",
+      "Surat keterangan dari Kepala Desa/Kepala Suku yang menyatakan bahwa Pelamar asli Papua."
+    ]
+  },
+  {
+    "nama": "Badan Pusat Statistik",
+    "slug": "badan-pusat-statistik",
+    "in_sscasn": true,
+    "total_formasi": 135,
+    "total_kuota": 7285,
+    "jenis_formasi": {
+      "UMUM": 6610,
+      "PENYANDANG DISABILITAS": 148,
+      "PUTRA/PUTRI PAPUA": 527
+    },
+    "group_pendidikan": {
+      "Diploma IV": 7285,
+      "S-1/Sarjana": 7285
+    },
+    "top_jabatan": [
+      {
+        "nama": "Statistisi Ahli Pertama",
+        "kuota": 7002,
+        "formasi_rows": 64
+      },
+      {
+        "nama": "Pranata Komputer Ahli Pertama",
+        "kuota": 283,
+        "formasi_rows": 71
+      }
+    ],
+    "unique_jabatan_count": 2,
+    "top_lokasi": [
+      {
+        "lokasi": "Provinsi Jawa Timur",
+        "kuota": 785
+      },
+      {
+        "lokasi": "Provinsi Jawa Barat",
+        "kuota": 735
+      },
+      {
+        "lokasi": "Provinsi Jawa Tengah",
+        "kuota": 680
+      },
+      {
+        "lokasi": "Provinsi Papua",
+        "kuota": 578
+      },
+      {
+        "lokasi": "Provinsi Sumatera Utara",
+        "kuota": 518
+      },
+      {
+        "lokasi": "Provinsi Sulawesi Selatan",
+        "kuota": 325
+      },
+      {
+        "lokasi": "Provinsi Nusa Tenggara Timur",
+        "kuota": 323
+      },
+      {
+        "lokasi": "Provinsi Aceh",
+        "kuota": 302
+      },
+      {
+        "lokasi": "Provinsi Sumatera Selatan",
+        "kuota": 250
+      },
+      {
+        "lokasi": "Provinsi Sulawesi Tenggara",
+        "kuota": 228
+      },
+      {
+        "lokasi": "Provinsi Sumatera Barat",
+        "kuota": 189
+      },
+      {
+        "lokasi": "Provinsi Lampung",
+        "kuota": 180
+      },
+      {
+        "lokasi": "Provinsi Papua Barat",
+        "kuota": 174
+      },
+      {
+        "lokasi": "Provinsi Sulawesi Tengah",
+        "kuota": 141
+      },
+      {
+        "lokasi": "Provinsi Kalimantan Barat",
+        "kuota": 138
+      }
+    ],
+    "penghasilan_min": 6791100,
+    "penghasilan_max": 9414528,
+    "usia_min": 18,
+    "usia_max": 35,
+    "disabilitas_kuota": 6331,
+    "butuh_str_rows": 0,
+    "sample_persyaratan": [
+      "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+      "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+      "Akta Kelahiran atau Surat Keterangan Lahir.",
+      "Surat keterangan dari Kepala Desa/Kepala Suku yang menyatakan bahwa Pelamar asli Papua."
+    ]
+  },
+  {
+    "nama": "Kementerian Agama",
+    "slug": "kementerian-agama",
+    "in_sscasn": true,
+    "total_formasi": 2319,
+    "total_kuota": 5840,
+    "jenis_formasi": {
+      "UMUM": 5711,
+      "PENYANDANG DISABILITAS": 117,
+      "PUTRA/PUTRI PAPUA": 12
+    },
+    "group_pendidikan": {
+      "S-2": 5132,
+      "S-3/Doktor": 708
+    },
+    "top_jabatan": [
+      {
+        "nama": "Dosen Asisten Ahli",
+        "kuota": 5132,
+        "formasi_rows": 1991
+      },
+      {
+        "nama": "Dosen Lektor",
+        "kuota": 708,
+        "formasi_rows": 328
+      }
+    ],
+    "unique_jabatan_count": 2,
+    "top_lokasi": [
+      {
+        "lokasi": "Kementerian Agama",
+        "kuota": 5840
+      }
+    ],
+    "penghasilan_min": 7982800,
+    "penghasilan_max": 9005600,
+    "usia_min": 18,
+    "usia_max": 40,
+    "disabilitas_kuota": 117,
+    "butuh_str_rows": 0,
+    "sample_persyaratan": [
+      "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+      "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+      "Asli Sertifikat Bahasa Asing dengan skor minimal IELTS 7.0 / TOEFL iBT 94 / TOEFL ITP 600 / PTE Academic 65",
+      "Akta Kelahiran atau Surat Keterangan Lahir.",
+      "Surat keterangan dari Kepala Desa/Kepala Suku yang menyatakan bahwa Pelamar asli Papua."
+    ]
+  },
+  {
+    "nama": "Mahkamah Agung RI",
+    "slug": "mahkamah-agung-ri",
+    "in_sscasn": true,
+    "total_formasi": 22,
+    "total_kuota": 4430,
+    "jenis_formasi": {
+      "UMUM": 4321,
+      "PUTRA/PUTRI PAPUA": 20,
+      "PENYANDANG DISABILITAS": 89
+    },
+    "group_pendidikan": {
+      "SLTA": 906,
+      "Diploma III/Sarjana Muda": 250,
+      "S-1/Sarjana": 3274
+    },
+    "top_jabatan": [
+      {
+        "nama": "ANALIS PERKARA PERADILAN",
+        "kuota": 1600,
+        "formasi_rows": 5
+      },
+      {
+        "nama": "PENGADMINISTRASI PERKANTORAN",
+        "kuota": 906,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "PENATA KELOLA SISTEM DAN TEKNOLOGI INFORMASI",
+        "kuota": 716,
+        "formasi_rows": 2
+      },
+      {
+        "nama": "PENELAAH TEKNIS KEBIJAKAN",
+        "kuota": 705,
+        "formasi_rows": 5
+      },
+      {
+        "nama": "PENGOLAH DATA DAN INFORMASI",
+        "kuota": 145,
+        "formasi_rows": 2
+      },
+      {
+        "nama": "PENATA KEPROTOKOLAN",
+        "kuota": 120,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "PENGELOLA PENANGANAN PERKARA",
+        "kuota": 100,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Pengelola Pengadaan Barang/Jasa Ahli Pertama",
+        "kuota": 80,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "KONSELOR SDM",
+        "kuota": 45,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Perawat Terampil",
+        "kuota": 5,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Asesor Sumber Daya Manusia Aparatur Ahli Pertama",
+        "kuota": 5,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Pranata Hubungan Masyarakat Ahli Pertama",
+        "kuota": 3,
+        "formasi_rows": 1
+      }
+    ],
+    "unique_jabatan_count": 12,
+    "top_lokasi": [
+      {
+        "lokasi": "PTP - MAHKAMAH AGUNG RI",
+        "kuota": 906
+      },
+      {
+        "lokasi": "CHU - MAHKAMAH AGUNG RI",
+        "kuota": 850
+      },
+      {
+        "lokasi": "PSTI - MAHKAMAH AGUNG RI",
+        "kuota": 716
+      },
+      {
+        "lokasi": "CHG - MAHKAMAH AGUNG RI",
+        "kuota": 600
+      },
+      {
+        "lokasi": "PTK - MAHKAMAH AGUNG RI",
+        "kuota": 510
+      },
+      {
+        "lokasi": "CHT - MAHKAMAH AGUNG RI",
+        "kuota": 150
+      },
+      {
+        "lokasi": "PDDI - MAHKAMAH AGUNG RI",
+        "kuota": 145
+      },
+      {
+        "lokasi": "PKPT - MAHKAMAH AGUNG RI",
+        "kuota": 120
+      },
+      {
+        "lokasi": "PTKB - MAHKAMAH AGUNG RI",
+        "kuota": 100
+      },
+      {
+        "lokasi": "PNP - MAHKAMAH AGUNG RI",
+        "kuota": 100
+      },
+      {
+        "lokasi": "PBJ - MAHKAMAH AGUNG RI",
+        "kuota": 80
+      },
+      {
+        "lokasi": "PTKA - MAHKAMAH AGUNG RI",
+        "kuota": 70
+      },
+      {
+        "lokasi": "KSD - MAHKAMAH AGUNG RI",
+        "kuota": 45
+      },
+      {
+        "lokasi": "PTKS - MAHKAMAH AGUNG RI",
+        "kuota": 20
+      },
+      {
+        "lokasi": "PTKR - MAHKAMAH AGUNG RI",
+        "kuota": 5
+      }
+    ],
+    "penghasilan_min": 2485900,
+    "penghasilan_max": 10856700,
+    "usia_min": 18,
+    "usia_max": 35,
+    "disabilitas_kuota": 89,
+    "butuh_str_rows": 1,
+    "sample_persyaratan": [
+      "Sertifikat bela diri yang diterbitkan oleh induk organisasi cabang olahraga bela diri resmi atau lembaga yang berwenang.",
+      "Surat keterangan belum menikah atau tidak pernah menikah dari Kelurahan atau Desa sesuai dengan domisili",
+      "Surat keterangan sehat dari Dokter Pemerintah yang mencantumkan keterangan tinggi badan, berat badan, dan indeks massa tubuh yang dikeluarkan mulai tanggal pendaftaran",
+      "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+      "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+      "Akta Kelahiran atau Surat Keterangan Lahir.",
+      "Surat keterangan dari Kepala Desa/Kepala Suku yang menyatakan bahwa Pelamar asli Papua."
+    ]
+  },
+  {
+    "nama": "Kementerian Pendidikan Dasar dan Menengah",
+    "slug": "kementerian-pendidikan-dasar-dan-menengah",
+    "in_sscasn": true,
+    "total_formasi": 1229,
+    "total_kuota": 3187,
+    "jenis_formasi": {
+      "UMUM": 3123,
+      "PENYANDANG DISABILITAS": 64
+    },
+    "group_pendidikan": {
+      "Lainnya": 1154,
+      "Diploma III/Sarjana Muda": 1136,
+      "Diploma IV": 270,
+      "S-1/Sarjana": 816,
+      "S-2": 77
+    },
+    "top_jabatan": [
+      {
+        "nama": "PENGOLAH DATA DAN INFORMASI",
+        "kuota": 645,
+        "formasi_rows": 236
+      },
+      {
+        "nama": "PENELAAH TEKNIS KEBIJAKAN",
+        "kuota": 339,
+        "formasi_rows": 163
+      },
+      {
+        "nama": "OPERATOR LABORATORIUM",
+        "kuota": 90,
+        "formasi_rows": 15
+      },
+      {
+        "nama": "Arsiparis Terampil",
+        "kuota": 84,
+        "formasi_rows": 72
+      },
+      {
+        "nama": "Pranata Hubungan Masyarakat Terampil",
+        "kuota": 81,
+        "formasi_rows": 75
+      },
+      {
+        "nama": "Widyaiswara Ahli Pertama",
+        "kuota": 77,
+        "formasi_rows": 41
+      },
+      {
+        "nama": "Pranata Sumber Daya Manusia Aparatur Terampil",
+        "kuota": 77,
+        "formasi_rows": 69
+      },
+      {
+        "nama": "Guru Ahli Pertama - GURU PENJASORKES",
+        "kuota": 75,
+        "formasi_rows": 4
+      },
+      {
+        "nama": "Guru Ahli Pertama - GURU BAHASA INDONESIA",
+        "kuota": 74,
+        "formasi_rows": 4
+      },
+      {
+        "nama": "Guru Ahli Pertama - GURU PPKN",
+        "kuota": 74,
+        "formasi_rows": 4
+      },
+      {
+        "nama": "Guru Ahli Pertama - GURU TIK",
+        "kuota": 74,
+        "formasi_rows": 4
+      },
+      {
+        "nama": "Guru Ahli Pertama - GURU BAHASA INGGRIS",
+        "kuota": 74,
+        "formasi_rows": 4
+      },
+      {
+        "nama": "Guru Ahli Pertama - GURU SENI BUDAYA",
+        "kuota": 74,
+        "formasi_rows": 4
+      },
+      {
+        "nama": "Guru Ahli Pertama - GURU PRAKARYA DAN KEWIRAUSAHAAN",
+        "kuota": 74,
+        "formasi_rows": 4
+      },
+      {
+        "nama": "Guru Ahli Pertama - GURU MATEMATIKA",
+        "kuota": 74,
+        "formasi_rows": 4
+      }
+    ],
+    "unique_jabatan_count": 73,
+    "top_lokasi": [
+      {
+        "lokasi": "Kementerian Pendidikan Dasar dan Menengah",
+        "kuota": 1727
+      },
+      {
+        "lokasi": "Sekolah Nasional Terintegrasi Regional I",
+        "kuota": 559
+      },
+      {
+        "lokasi": "Sekolah Nasional Terintegrasi Regional II",
+        "kuota": 431
+      },
+      {
+        "lokasi": "Sekolah Nasional Terintegrasi Regional III",
+        "kuota": 270
+      },
+      {
+        "lokasi": "Sekolah Nasional Terintegrasi Regional IV",
+        "kuota": 198
+      },
+      {
+        "lokasi": "Sekolah Nasional Terintegrasi Regional III & IV",
+        "kuota": 2
+      }
+    ],
+    "penghasilan_min": 5061450,
+    "penghasilan_max": 8852750,
+    "usia_min": 18,
+    "usia_max": 35,
+    "disabilitas_kuota": 3187,
+    "butuh_str_rows": 1,
+    "sample_persyaratan": [
+      "Surat persetujuan secara tertulis untuk mengikuti seleksi yang ditandatangani oleh ketua yayasan bagi pelamar dengan status guru non ASN yang bekerja pada satuan pendidikan yang diselenggarakan oleh masyarakat.",
+      "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+      "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;"
+    ]
+  },
+  {
+    "nama": "Kementerian Pertanian",
+    "slug": "kementerian-pertanian",
+    "in_sscasn": true,
+    "total_formasi": 1013,
+    "total_kuota": 2364,
+    "jenis_formasi": {
+      "UMUM": 2274,
+      "PENYANDANG DISABILITAS": 48,
+      "LULUSAN TERBAIK": 31,
+      "PUTRA/PUTRI PAPUA": 11
+    },
+    "group_pendidikan": {
+      "Diploma III/Sarjana Muda": 629,
+      "S-1/Sarjana": 1069,
+      "Diploma IV": 972,
+      "SLTA": 157,
+      "Profesi": 58,
+      "SLTA Kejuruan": 117,
+      "S-2": 118
+    },
+    "top_jabatan": [
+      {
+        "nama": "Penyuluh Pertanian Ahli Pertama",
+        "kuota": 501,
+        "formasi_rows": 32
+      },
+      {
+        "nama": "PENGOLAH DATA DAN INFORMASI",
+        "kuota": 215,
+        "formasi_rows": 106
+      },
+      {
+        "nama": "PENELAAH TEKNIS KEBIJAKAN",
+        "kuota": 185,
+        "formasi_rows": 100
+      },
+      {
+        "nama": "PENGADMINISTRASI PERKANTORAN",
+        "kuota": 153,
+        "formasi_rows": 64
+      },
+      {
+        "nama": "Analis Prasarana dan Sarana Pertanian Ahli Pertama",
+        "kuota": 144,
+        "formasi_rows": 21
+      },
+      {
+        "nama": "Arsiparis Terampil",
+        "kuota": 65,
+        "formasi_rows": 47
+      },
+      {
+        "nama": "Pranata Komputer Ahli Pertama",
+        "kuota": 51,
+        "formasi_rows": 30
+      },
+      {
+        "nama": "Dosen Asisten Ahli",
+        "kuota": 49,
+        "formasi_rows": 8
+      },
+      {
+        "nama": "Medik Veteriner Ahli Pertama",
+        "kuota": 45,
+        "formasi_rows": 20
+      },
+      {
+        "nama": "Pengelola Sumber Daya Air Ahli Pertama",
+        "kuota": 45,
+        "formasi_rows": 15
+      },
+      {
+        "nama": "Perekayasa Ahli Pertama",
+        "kuota": 44,
+        "formasi_rows": 24
+      },
+      {
+        "nama": "Pranata Keuangan APBN Terampil",
+        "kuota": 43,
+        "formasi_rows": 35
+      },
+      {
+        "nama": "Paramedik Veteriner Pemula",
+        "kuota": 38,
+        "formasi_rows": 16
+      },
+      {
+        "nama": "Penata Laksana Barang Terampil",
+        "kuota": 37,
+        "formasi_rows": 35
+      },
+      {
+        "nama": "Analis Sumber Daya Manusia Aparatur Ahli Pertama",
+        "kuota": 36,
+        "formasi_rows": 23
+      }
+    ],
+    "unique_jabatan_count": 73,
+    "top_lokasi": [
+      {
+        "lokasi": "Kementerian Pertanian",
+        "kuota": 2364
+      }
+    ],
+    "penghasilan_min": 2184000,
+    "penghasilan_max": 7380850,
+    "usia_min": 18,
+    "usia_max": 35,
+    "disabilitas_kuota": 48,
+    "butuh_str_rows": 7,
+    "sample_persyaratan": [
+      "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+      "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+      "<b>Bukti predikat lulusan terbaik (cum laude)</b>; dan <b>Bukti akreditasi</b> perguruan tinggi <b>dan</b> program studi masing-masing <b>A/Unggul</b> pada saat tanggal kelulusan dari PDDikti/BAN-PT/LAM. Seluruh dokumen digabung dalam 1 (satu) file pdf.",
+      "Akta Kelahiran atau Surat Keterangan Lahir.",
+      "Surat keterangan dari Kepala Desa/Kepala Suku yang menyatakan bahwa Pelamar asli Papua."
+    ]
+  },
+  {
+    "nama": "Kementerian Kelautan dan Perikanan",
+    "slug": "kementerian-kelautan-dan-perikanan",
+    "in_sscasn": true,
+    "total_formasi": 606,
+    "total_kuota": 2132,
+    "jenis_formasi": {
+      "UMUM": 2091,
+      "PUTRA/PUTRI PAPUA": 35,
+      "PENYANDANG DISABILITAS": 6
+    },
+    "group_pendidikan": {
+      "Diploma III/Sarjana Muda": 525,
+      "Diploma IV": 1132,
+      "S-1/Sarjana": 1157,
+      "SLTA Kejuruan": 100,
+      "SLTA": 79,
+      "Profesi": 2,
+      "S-2": 5
+    },
+    "top_jabatan": [
+      {
+        "nama": "PENATA KELOLA KELAUTAN DAN PERIKANAN",
+        "kuota": 349,
+        "formasi_rows": 42
+      },
+      {
+        "nama": "Penyuluh Perikanan Ahli Pertama",
+        "kuota": 203,
+        "formasi_rows": 9
+      },
+      {
+        "nama": "Analis Pengusahaan Jasa Kelautan Ahli Pertama",
+        "kuota": 111,
+        "formasi_rows": 12
+      },
+      {
+        "nama": "Inspektur Mutu Hasil Perikanan Ahli Pertama",
+        "kuota": 107,
+        "formasi_rows": 7
+      },
+      {
+        "nama": "Analis Akuakultur Ahli Pertama",
+        "kuota": 100,
+        "formasi_rows": 6
+      },
+      {
+        "nama": "Pengelola Ekosistem Laut dan Pesisir Ahli Pertama",
+        "kuota": 82,
+        "formasi_rows": 23
+      },
+      {
+        "nama": "Asisten Penyuluh Perikanan Terampil",
+        "kuota": 70,
+        "formasi_rows": 8
+      },
+      {
+        "nama": "KELASI KAPAL KELAS I",
+        "kuota": 70,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Pengelola Produksi Perikanan Tangkap Ahli Pertama",
+        "kuota": 64,
+        "formasi_rows": 21
+      },
+      {
+        "nama": "Teknisi Akuakultur Terampil",
+        "kuota": 61,
+        "formasi_rows": 4
+      },
+      {
+        "nama": "Pengelola Kesehatan Ikan Ahli Pertama",
+        "kuota": 53,
+        "formasi_rows": 5
+      },
+      {
+        "nama": "Pengawas Perikanan Ahli Pertama",
+        "kuota": 46,
+        "formasi_rows": 13
+      },
+      {
+        "nama": "JURU MINYAK KAPAL KELAS I",
+        "kuota": 46,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Asisten Inspektur Mutu Hasil Perikanan Terampil",
+        "kuota": 45,
+        "formasi_rows": 3
+      },
+      {
+        "nama": "Analis Pengelolaan Keuangan APBN Ahli Pertama",
+        "kuota": 44,
+        "formasi_rows": 43
+      }
+    ],
+    "unique_jabatan_count": 60,
+    "top_lokasi": [
+      {
+        "lokasi": "Kementerian Kelautan dan Perikanan",
+        "kuota": 1612
+      },
+      {
+        "lokasi": "DIREKTORAT JENDERAL PERIKANAN BUDI DAYA A",
+        "kuota": 177
+      },
+      {
+        "lokasi": "BADAN PENGENDALIAN DAN PENGAWASAN MUTU HASIL KELAUTAN DAN PERIKANAN",
+        "kuota": 142
+      },
+      {
+        "lokasi": "DIREKTORAT JENDERAL PERIKANAN TANGKAP",
+        "kuota": 116
+      },
+      {
+        "lokasi": "DIREKTORAT JENDERAL PERIKANAN BUDI DAYA B",
+        "kuota": 85
+      }
+    ],
+    "penghasilan_min": 5000000,
+    "penghasilan_max": 8800000,
+    "usia_min": 18,
+    "usia_max": 35,
+    "disabilitas_kuota": 6,
+    "butuh_str_rows": 1,
+    "sample_persyaratan": [
+      "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+      "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+      "Akta Kelahiran atau Surat Keterangan Lahir.",
+      "Surat keterangan dari Kepala Desa/Kepala Suku yang menyatakan bahwa Pelamar asli Papua.",
+      "Sertifikat BST (Basic Safety Training) atau BST-F (Basic Safety Training for Fisheries)",
+      "Sertifikat TOEFL ITP dengan skor minimal 500 atau Sertifikat IELTS dengan skor minimal 5,5 yang masih berlaku (maksimal 2 tahun sejak diterbitkan)",
+      "Sertifikat ANKAPIN (Minimal ANKAPIN II)",
+      "Sertifikat ATKAPIN (Minimal ATKAPIN II)",
+      "Sertifikat TOEFL ITP dengan skor minimal 550 atau Sertifikat IELTS dengan skor minimal 6 yang masih berlaku (maksimal 2 tahun sejak diterbitkan)",
+      "Sertifikat Keahlian Ahli Nautika Kapal Perikanan (ANKAPIN) I atau Ahli Teknika Kapal Perikanan (ATKAPIN) I."
+    ]
+  },
+  {
+    "nama": "Badan Pengawasan Keuangan dan Pembangunan",
+    "slug": "badan-pengawasan-keuangan-dan-pembangunan",
+    "in_sscasn": true,
+    "total_formasi": 27,
+    "total_kuota": 2007,
+    "jenis_formasi": {
+      "PENYANDANG DISABILITAS": 41,
+      "UMUM": 1966
+    },
+    "group_pendidikan": {
+      "Diploma IV": 1835,
+      "S-1/Sarjana": 1835,
+      "Diploma III/Sarjana Muda": 172
+    },
+    "top_jabatan": [
+      {
+        "nama": "Auditor Ahli Pertama",
+        "kuota": 1500,
+        "formasi_rows": 4
+      },
+      {
+        "nama": "PENELAAH TEKNIS KEBIJAKAN",
+        "kuota": 186,
+        "formasi_rows": 8
+      },
+      {
+        "nama": "PENGOLAH DATA DAN INFORMASI",
+        "kuota": 172,
+        "formasi_rows": 6
+      },
+      {
+        "nama": "Pranata Hubungan Masyarakat Ahli Pertama",
+        "kuota": 67,
+        "formasi_rows": 2
+      },
+      {
+        "nama": "PENATA KEPROTOKOLAN",
+        "kuota": 36,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "KONSELOR SDM",
+        "kuota": 18,
+        "formasi_rows": 2
+      },
+      {
+        "nama": "Arsiparis Ahli Pertama",
+        "kuota": 10,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Statistisi Ahli Pertama",
+        "kuota": 8,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Analis Hukum Ahli Pertama",
+        "kuota": 5,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Analis Anggaran Ahli Pertama",
+        "kuota": 5,
+        "formasi_rows": 1
+      }
+    ],
+    "unique_jabatan_count": 10,
+    "top_lokasi": [
+      {
+        "lokasi": "Badan Pengawasan Keuangan dan Pembangunan",
+        "kuota": 2007
+      }
+    ],
+    "penghasilan_min": 7700000,
+    "penghasilan_max": 11500000,
+    "usia_min": 18,
+    "usia_max": 35,
+    "disabilitas_kuota": 41,
+    "butuh_str_rows": 0,
+    "sample_persyaratan": [
+      "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+      "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;"
+    ]
+  },
+  {
+    "nama": "Kementerian Keuangan",
+    "slug": "kementerian-keuangan",
+    "in_sscasn": true,
+    "total_formasi": 158,
+    "total_kuota": 1915,
+    "jenis_formasi": {
+      "UMUM": 1802,
+      "PUTRA/PUTRI PAPUA": 33,
+      "LULUSAN TERBAIK": 41,
+      "PENYANDANG DISABILITAS": 39
+    },
+    "group_pendidikan": {
+      "S-1/Sarjana": 1067,
+      "Diploma IV": 192,
+      "SLTA": 739,
+      "Diploma III/Sarjana Muda": 62,
+      "SLTA Kejuruan": 46,
+      "SLTA Keguruan": 46
+    },
+    "top_jabatan": [
+      {
+        "nama": "PENELAAH TEKNIS KEBIJAKAN",
+        "kuota": 1068,
+        "formasi_rows": 146
+      },
+      {
+        "nama": "PETUGAS LALU LINTAS BARANG IMPOR, EKSPOR, DAN BARANG KENA CUKAI",
+        "kuota": 568,
+        "formasi_rows": 3
+      },
+      {
+        "nama": "KELASI KAPAL KELAS I",
+        "kuota": 122,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "JURU MESIN KAPAL KELAS I",
+        "kuota": 93,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "PENGOLAH DATA DAN INFORMASI",
+        "kuota": 38,
+        "formasi_rows": 4
+      },
+      {
+        "nama": "MUALIM II KAPAL KELAS I",
+        "kuota": 12,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "MASINIS II KAPAL KELAS I",
+        "kuota": 12,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "PENGADMINISTRASI PERKANTORAN",
+        "kuota": 2,
+        "formasi_rows": 1
+      }
+    ],
+    "unique_jabatan_count": 8,
+    "top_lokasi": [
+      {
+        "lokasi": "Direktorat Jenderal Bea dan Cukai (DJBC)",
+        "kuota": 898
+      },
+      {
+        "lokasi": "Direktorat Jenderal Pajak (DJP)",
+        "kuota": 599
+      },
+      {
+        "lokasi": "Sekretariat Jenderal (SETJEN)",
+        "kuota": 86
+      },
+      {
+        "lokasi": "Direktorat Jenderal Kekayaan Negara (DJKN)",
+        "kuota": 84
+      },
+      {
+        "lokasi": "Direktorat Jenderal Stabilitas dan Pengembangan Sektor Keuangan (DJSPSK)",
+        "kuota": 67
+      },
+      {
+        "lokasi": "Badan Teknologi, Informasi, dan Intelijen Keuangan (BATII)",
+        "kuota": 45
+      },
+      {
+        "lokasi": "Inspektorat Jenderal (ITJEN)",
+        "kuota": 37
+      },
+      {
+        "lokasi": "Direktorat Jenderal Perbendaharaan (DJPB)",
+        "kuota": 27
+      },
+      {
+        "lokasi": "Direktorat Jenderal Perimbangan Keuangan (DJPK)",
+        "kuota": 20
+      },
+      {
+        "lokasi": "Badan Pendidikan dan Pelatihan Keuangan (BPPK)",
+        "kuota": 16
+      },
+      {
+        "lokasi": "Direktorat Jenderal Strategi Ekonomi dan Fiskal (DJSEF)",
+        "kuota": 16
+      },
+      {
+        "lokasi": "Direktorat Jenderal Anggaran  (DJA)",
+        "kuota": 14
+      },
+      {
+        "lokasi": "Direktorat Jenderal Pengelolaan Pembiayaan dan Risiko (DJPPR)",
+        "kuota": 6
+      }
+    ],
+    "penghasilan_min": 5338000,
+    "penghasilan_max": 11243200,
+    "usia_min": 18,
+    "usia_max": 35,
+    "disabilitas_kuota": 1017,
+    "butuh_str_rows": 0,
+    "sample_persyaratan": [
+      "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+      "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+      "Akta Kelahiran atau Surat Keterangan Lahir.",
+      "Surat keterangan dari Kepala Desa/Kepala Suku yang menyatakan bahwa Pelamar asli Papua.",
+      "<b>Bukti predikat lulusan terbaik (cum laude)</b>; dan <b>Bukti akreditasi</b> perguruan tinggi <b>dan</b> program studi masing-masing <b>A/Unggul</b> pada saat tanggal kelulusan dari PDDikti/BAN-PT/LAM. Seluruh dokumen digabung dalam 1 (satu) file pdf.",
+      "Sertifikat keterampilan Basic Safety Training (BST) yang masih berlaku pada saat pendaftaran (scan berwarna)."
+    ]
+  },
+  {
+    "nama": "Kejaksaan Republik Indonesia",
+    "slug": "kejaksaan-republik-indonesia",
+    "in_sscasn": true,
+    "total_formasi": 30,
+    "total_kuota": 1660,
+    "jenis_formasi": {
+      "UMUM": 1510,
+      "PUTRA/PUTRI PAPUA": 30,
+      "LULUSAN TERBAIK": 86,
+      "PENYANDANG DISABILITAS": 34
+    },
+    "group_pendidikan": {
+      "S-1/Sarjana": 860,
+      "Diploma III/Sarjana Muda": 604,
+      "S-2": 38,
+      "Profesi": 156,
+      "Diploma IV": 260,
+      "Subspesialis": 2
+    },
+    "top_jabatan": [
+      {
+        "nama": "Jaksa Ahli Pertama",
+        "kuota": 600,
+        "formasi_rows": 3
+      },
+      {
+        "nama": "Pranata Komputer Terampil",
+        "kuota": 520,
+        "formasi_rows": 3
+      },
+      {
+        "nama": "Sandiman Ahli Pertama",
+        "kuota": 260,
+        "formasi_rows": 3
+      },
+      {
+        "nama": "Dokter Ahli Pertama",
+        "kuota": 96,
+        "formasi_rows": 11
+      },
+      {
+        "nama": "Perawat Terampil",
+        "kuota": 40,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Perawat Ahli Pertama",
+        "kuota": 37,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Apoteker Ahli Pertama",
+        "kuota": 26,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Asisten Apoteker Terampil",
+        "kuota": 22,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Dokter Gigi Ahli Pertama",
+        "kuota": 19,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Psikolog Klinis Ahli Pertama",
+        "kuota": 15,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Pranata Laboratorium Kesehatan Terampil",
+        "kuota": 15,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Terapis Gigi dan Mulut Terampil",
+        "kuota": 7,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Dokter Ahli Muda",
+        "kuota": 2,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Fisikawan Medis Ahli Pertama",
+        "kuota": 1,
+        "formasi_rows": 1
+      }
+    ],
+    "unique_jabatan_count": 14,
+    "top_lokasi": [
+      {
+        "lokasi": "Kejaksaan Agung Jakarta",
+        "kuota": 1657
+      },
+      {
+        "lokasi": "Kejaksaan Agung",
+        "kuota": 3
+      }
+    ],
+    "penghasilan_min": 7078720,
+    "penghasilan_max": 11242276,
+    "usia_min": 18,
+    "usia_max": 40,
+    "disabilitas_kuota": 34,
+    "butuh_str_rows": 21,
+    "sample_persyaratan": [
+      "Sertifikat asli TOEFL iBT, TOEFL PBT (Prediction), TOEFL CBT, IELTS, atau TOEIC yang masih berlaku, diterbitkan oleh lembaga resmi, dan ditandatangani oleh pejabat yang berwenang.",
+      "Surat Keterangan Belum Pernah Menikah yang diterbitkan oleh Lurah atau Kepala Desa sesuai dengan wilayah alamat kependudukan yang tercantum pada KTP pelamar.",
+      "Surat Keterangan Dokter yang memuat hasil pengukuran tinggi badan, berat badan, dan perhitungan Body Mass Index (BMI), yang ditandatangani oleh dokter yang berstatus Pegawai Negeri Sipil (PNS) dengan mencantumkan Nomor Induk Pegawai (NIP).",
+      "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+      "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+      "Akta Kelahiran atau Surat Keterangan Lahir.",
+      "Surat keterangan dari Kepala Desa/Kepala Suku yang menyatakan bahwa Pelamar asli Papua.",
+      "<b>Bukti predikat lulusan terbaik (cum laude)</b>; dan <b>Bukti akreditasi</b> perguruan tinggi <b>dan</b> program studi masing-masing <b>A/Unggul</b> pada saat tanggal kelulusan dari PDDikti/BAN-PT/LAM. Seluruh dokumen digabung dalam 1 (satu) file pdf."
+    ]
+  },
+  {
+    "nama": "Badan Gizi Nasional",
+    "slug": "badan-gizi-nasional",
+    "in_sscasn": true,
+    "total_formasi": 552,
+    "total_kuota": 1618,
+    "jenis_formasi": {
+      "UMUM": 1563,
+      "PENYANDANG DISABILITAS": 33,
+      "LULUSAN TERBAIK": 16,
+      "PUTRA/PUTRI PAPUA": 6
+    },
+    "group_pendidikan": {
+      "Diploma IV": 1417,
+      "S-1/Sarjana": 1618
+    },
+    "top_jabatan": [
+      {
+        "nama": "PENELAAH TEKNIS KEBIJAKAN",
+        "kuota": 1329,
+        "formasi_rows": 499
+      },
+      {
+        "nama": "Auditor Ahli Pertama",
+        "kuota": 72,
+        "formasi_rows": 6
+      },
+      {
+        "nama": "Perencana Ahli Pertama",
+        "kuota": 60,
+        "formasi_rows": 7
+      },
+      {
+        "nama": "Analis Kebijakan Ahli Pertama",
+        "kuota": 50,
+        "formasi_rows": 19
+      },
+      {
+        "nama": "Analis Sumber Daya Manusia Aparatur Ahli Pertama",
+        "kuota": 37,
+        "formasi_rows": 7
+      },
+      {
+        "nama": "Pranata Komputer Ahli Pertama",
+        "kuota": 26,
+        "formasi_rows": 3
+      },
+      {
+        "nama": "Perancang Peraturan Perundang-undangan Ahli Pertama",
+        "kuota": 10,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Statistisi Ahli Pertama",
+        "kuota": 8,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Analis Pengembangan Kompetensi ASN Ahli Pertama",
+        "kuota": 7,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Analis Hukum Ahli Pertama",
+        "kuota": 7,
+        "formasi_rows": 2
+      },
+      {
+        "nama": "Pengelola Pengadaan Barang/Jasa Ahli Pertama",
+        "kuota": 5,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Manggala Informatika Ahli Pertama",
+        "kuota": 3,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Analis Kerja Sama Ahli Pertama",
+        "kuota": 2,
+        "formasi_rows": 2
+      },
+      {
+        "nama": "Pustakawan Ahli Pertama",
+        "kuota": 1,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Sandiman Ahli Pertama",
+        "kuota": 1,
+        "formasi_rows": 1
+      }
+    ],
+    "unique_jabatan_count": 15,
+    "top_lokasi": [
+      {
+        "lokasi": "Badan Gizi Nasional",
+        "kuota": 1618
+      }
+    ],
+    "penghasilan_min": 6360320,
+    "penghasilan_max": 8734850,
+    "usia_min": 18,
+    "usia_max": 35,
+    "disabilitas_kuota": 33,
+    "butuh_str_rows": 0,
+    "sample_persyaratan": [
+      "Surat Pernyataan Kesediaan Penempatan",
+      "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+      "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+      "<b>Bukti predikat lulusan terbaik (cum laude)</b>; dan <b>Bukti akreditasi</b> perguruan tinggi <b>dan</b> program studi masing-masing <b>A/Unggul</b> pada saat tanggal kelulusan dari PDDikti/BAN-PT/LAM. Seluruh dokumen digabung dalam 1 (satu) file pdf.",
+      "Akta Kelahiran atau Surat Keterangan Lahir.",
+      "Surat keterangan dari Kepala Desa/Kepala Suku yang menyatakan bahwa Pelamar asli Papua."
+    ]
+  },
+  {
+    "nama": "Kementerian Hukum",
+    "slug": "kementerian-hukum",
+    "in_sscasn": true,
+    "total_formasi": 53,
+    "total_kuota": 1297,
+    "jenis_formasi": {
+      "PENYANDANG DISABILITAS": 26,
+      "PUTRA/PUTRI PAPUA": 26,
+      "LULUSAN TERBAIK": 26,
+      "UMUM": 1219
+    },
+    "group_pendidikan": {
+      "S-1/Sarjana": 882,
+      "Diploma III/Sarjana Muda": 200,
+      "Diploma IV": 359,
+      "S-2": 35,
+      "SLTA": 180
+    },
+    "top_jabatan": [
+      {
+        "nama": "PENGOLAH DATA DAN INFORMASI",
+        "kuota": 200,
+        "formasi_rows": 3
+      },
+      {
+        "nama": "Pranata Komputer Ahli Pertama",
+        "kuota": 200,
+        "formasi_rows": 5
+      },
+      {
+        "nama": "PENGADMINISTRASI PERKANTORAN",
+        "kuota": 180,
+        "formasi_rows": 3
+      },
+      {
+        "nama": "Analis Kekayaan Intelektual Ahli Pertama",
+        "kuota": 134,
+        "formasi_rows": 5
+      },
+      {
+        "nama": "Perancang Peraturan Perundang-undangan Ahli Pertama",
+        "kuota": 131,
+        "formasi_rows": 5
+      },
+      {
+        "nama": "Analis Hukum Ahli Pertama",
+        "kuota": 104,
+        "formasi_rows": 5
+      },
+      {
+        "nama": "PENELAAH TEKNIS KEBIJAKAN",
+        "kuota": 83,
+        "formasi_rows": 2
+      },
+      {
+        "nama": "Penyuluh Hukum Ahli Pertama",
+        "kuota": 81,
+        "formasi_rows": 5
+      },
+      {
+        "nama": "Penata Kelola Informatika SPBE Ahli Pertama",
+        "kuota": 76,
+        "formasi_rows": 5
+      },
+      {
+        "nama": "Pemeriksa Paten Ahli Pertama",
+        "kuota": 40,
+        "formasi_rows": 3
+      },
+      {
+        "nama": "Widyaiswara Ahli Pertama",
+        "kuota": 32,
+        "formasi_rows": 2
+      },
+      {
+        "nama": "Pemeriksa Merek Ahli Pertama",
+        "kuota": 20,
+        "formasi_rows": 3
+      },
+      {
+        "nama": "Pemeriksa Desain Industri Ahli Pertama",
+        "kuota": 10,
+        "formasi_rows": 3
+      },
+      {
+        "nama": "Dosen Asisten Ahli",
+        "kuota": 3,
+        "formasi_rows": 2
+      },
+      {
+        "nama": "Penerjemah Ahli Pertama",
+        "kuota": 3,
+        "formasi_rows": 2
+      }
+    ],
+    "unique_jabatan_count": 15,
+    "top_lokasi": [
+      {
+        "lokasi": "Kementerian Hukum - Kantor Wilayah",
+        "kuota": 644
+      },
+      {
+        "lokasi": "Kementerian Hukum - Unit Utama",
+        "kuota": 607
+      },
+      {
+        "lokasi": "Kementerian Hukum",
+        "kuota": 46
+      }
+    ],
+    "penghasilan_min": 5318250,
+    "penghasilan_max": 9848000,
+    "usia_min": 18,
+    "usia_max": 35,
+    "disabilitas_kuota": 26,
+    "butuh_str_rows": 0,
+    "sample_persyaratan": [
+      "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+      "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+      "Akta Kelahiran atau Surat Keterangan Lahir.",
+      "Surat keterangan dari Kepala Desa/Kepala Suku yang menyatakan bahwa Pelamar asli Papua.",
+      "<b>Bukti predikat lulusan terbaik (cum laude)</b>; dan <b>Bukti akreditasi</b> perguruan tinggi <b>dan</b> program studi masing-masing <b>A/Unggul</b> pada saat tanggal kelulusan dari PDDikti/BAN-PT/LAM. Seluruh dokumen digabung dalam 1 (satu) file pdf."
+    ]
+  },
+  {
+    "nama": "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional",
+    "slug": "kementerian-kependudukan-dan-pembangunan-keluarga-badan-kependudukan-dan-keluarga-berencana-nasional",
+    "in_sscasn": true,
+    "total_formasi": 173,
+    "total_kuota": 1049,
+    "jenis_formasi": {
+      "UMUM": 966,
+      "LULUSAN TERBAIK": 52,
+      "PENYANDANG DISABILITAS": 21,
+      "PUTRA/PUTRI PAPUA": 10
+    },
+    "group_pendidikan": {
+      "Diploma IV": 521,
+      "S-1/Sarjana": 524,
+      "S-2": 8,
+      "Diploma III/Sarjana Muda": 517
+    },
+    "top_jabatan": [
+      {
+        "nama": "Petugas Lapangan Keluarga Berencana Terampil",
+        "kuota": 500,
+        "formasi_rows": 26
+      },
+      {
+        "nama": "Penyuluh Keluarga Berencana Ahli Pertama",
+        "kuota": 438,
+        "formasi_rows": 39
+      },
+      {
+        "nama": "PENATA KELOLA PEMERINTAHAN",
+        "kuota": 32,
+        "formasi_rows": 31
+      },
+      {
+        "nama": "PENATA KELOLA SISTEM DAN TEKNOLOGI INFORMASI",
+        "kuota": 24,
+        "formasi_rows": 24
+      },
+      {
+        "nama": "PENELAAH TEKNIS KEBIJAKAN",
+        "kuota": 12,
+        "formasi_rows": 12
+      },
+      {
+        "nama": "Widyaiswara Ahli Pertama",
+        "kuota": 8,
+        "formasi_rows": 8
+      },
+      {
+        "nama": "Penata Kependudukan dan Keluarga Berencana Ahli Pertama",
+        "kuota": 8,
+        "formasi_rows": 8
+      },
+      {
+        "nama": "Pranata Komputer Terampil",
+        "kuota": 6,
+        "formasi_rows": 6
+      },
+      {
+        "nama": "Arsiparis Terampil",
+        "kuota": 6,
+        "formasi_rows": 6
+      },
+      {
+        "nama": "Pranata Sumber Daya Manusia Aparatur Terampil",
+        "kuota": 5,
+        "formasi_rows": 5
+      },
+      {
+        "nama": "Analis Pengembangan Kompetensi ASN Ahli Pertama",
+        "kuota": 3,
+        "formasi_rows": 2
+      },
+      {
+        "nama": "Auditor Ahli Pertama",
+        "kuota": 3,
+        "formasi_rows": 2
+      },
+      {
+        "nama": "Arsiparis Ahli Pertama",
+        "kuota": 2,
+        "formasi_rows": 2
+      },
+      {
+        "nama": "Pranata Hubungan Masyarakat Ahli Pertama",
+        "kuota": 1,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Pranata Komputer Ahli Pertama",
+        "kuota": 1,
+        "formasi_rows": 1
+      }
+    ],
+    "unique_jabatan_count": 15,
+    "top_lokasi": [
+      {
+        "lokasi": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional",
+        "kuota": 1049
+      }
+    ],
+    "penghasilan_min": 2485900,
+    "penghasilan_max": 9158934,
+    "usia_min": 18,
+    "usia_max": 35,
+    "disabilitas_kuota": 116,
+    "butuh_str_rows": 0,
+    "sample_persyaratan": [
+      "Sertifikat TOEFL (ITP atau prediction) paling rendah 450 atau skor IELTS paling rendah 5.0 yang diperoleh dalam 2 (dua) tahun terakhir, dikecualikan bagi pelamar kebutuhan khusus putra/putri Papua",
+      "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+      "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+      "<b>Bukti predikat lulusan terbaik (cum laude)</b>; dan <b>Bukti akreditasi</b> perguruan tinggi <b>dan</b> program studi masing-masing <b>A/Unggul</b> pada saat tanggal kelulusan dari PDDikti/BAN-PT/LAM. Seluruh dokumen digabung dalam 1 (satu) file pdf.",
+      "Akta Kelahiran atau Surat Keterangan Lahir.",
+      "Surat keterangan dari Kepala Desa/Kepala Suku yang menyatakan bahwa Pelamar asli Papua."
+    ]
+  },
+  {
+    "nama": "Kementerian Hak Asasi Manusia",
+    "slug": "kementerian-hak-asasi-manusia",
+    "in_sscasn": true,
+    "total_formasi": 16,
+    "total_kuota": 1000,
+    "jenis_formasi": {
+      "PENYANDANG DISABILITAS": 25,
+      "UMUM": 895,
+      "PUTRA/PUTRI PAPUA": 70,
+      "LULUSAN TERBAIK": 10
+    },
+    "group_pendidikan": {
+      "S-1/Sarjana": 728,
+      "Diploma IV": 27,
+      "SLTA": 267,
+      "S-2": 5
+    },
+    "top_jabatan": [
+      {
+        "nama": "Analis Hak Asasi Manusia Ahli Pertama",
+        "kuota": 639,
+        "formasi_rows": 3
+      },
+      {
+        "nama": "PENGADMINISTRASI PERKANTORAN",
+        "kuota": 267,
+        "formasi_rows": 2
+      },
+      {
+        "nama": "Auditor Ahli Pertama",
+        "kuota": 30,
+        "formasi_rows": 2
+      },
+      {
+        "nama": "Analis Kebijakan Ahli Pertama",
+        "kuota": 26,
+        "formasi_rows": 3
+      },
+      {
+        "nama": "Pranata Hubungan Masyarakat Ahli Pertama",
+        "kuota": 21,
+        "formasi_rows": 3
+      },
+      {
+        "nama": "Pranata Komputer Ahli Pertama",
+        "kuota": 6,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Pengelola Pengadaan Barang/Jasa Ahli Pertama",
+        "kuota": 6,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Widyaiswara Ahli Pertama",
+        "kuota": 5,
+        "formasi_rows": 1
+      }
+    ],
+    "unique_jabatan_count": 8,
+    "top_lokasi": [
+      {
+        "lokasi": "Kementerian Hak Asasi Manusia",
+        "kuota": 1000
+      }
+    ],
+    "penghasilan_min": 5318250,
+    "penghasilan_max": 9363950,
+    "usia_min": 18,
+    "usia_max": 35,
+    "disabilitas_kuota": 984,
+    "butuh_str_rows": 0,
+    "sample_persyaratan": [
+      "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+      "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+      "Akta Kelahiran atau Surat Keterangan Lahir.",
+      "Surat keterangan dari Kepala Desa/Kepala Suku yang menyatakan bahwa Pelamar asli Papua.",
+      "<b>Bukti predikat lulusan terbaik (cum laude)</b>; dan <b>Bukti akreditasi</b> perguruan tinggi <b>dan</b> program studi masing-masing <b>A/Unggul</b> pada saat tanggal kelulusan dari PDDikti/BAN-PT/LAM. Seluruh dokumen digabung dalam 1 (satu) file pdf."
+    ]
+  },
+  {
+    "nama": "Kementerian Koperasi",
+    "slug": "kementerian-koperasi",
+    "in_sscasn": true,
+    "total_formasi": 274,
+    "total_kuota": 986,
+    "jenis_formasi": {
+      "UMUM": 936,
+      "LULUSAN TERBAIK": 10,
+      "PENYANDANG DISABILITAS": 20,
+      "PUTRA/PUTRI PAPUA": 20
+    },
+    "group_pendidikan": {
+      "S-1/Sarjana": 843,
+      "Diploma IV": 725,
+      "Diploma III/Sarjana Muda": 137,
+      "Profesi": 5
+    },
+    "top_jabatan": [
+      {
+        "nama": "Pengawas Koperasi Ahli Pertama",
+        "kuota": 586,
+        "formasi_rows": 22
+      },
+      {
+        "nama": "PENGOLAH DATA DAN INFORMASI",
+        "kuota": 50,
+        "formasi_rows": 43
+      },
+      {
+        "nama": "Analis Kebijakan Ahli Pertama",
+        "kuota": 48,
+        "formasi_rows": 27
+      },
+      {
+        "nama": "Arsiparis Terampil",
+        "kuota": 48,
+        "formasi_rows": 32
+      },
+      {
+        "nama": "PENELAAH TEKNIS KEBIJAKAN",
+        "kuota": 41,
+        "formasi_rows": 30
+      },
+      {
+        "nama": "Pranata Komputer Ahli Pertama",
+        "kuota": 30,
+        "formasi_rows": 18
+      },
+      {
+        "nama": "Pengembang Kewirausahaan Ahli Pertama",
+        "kuota": 26,
+        "formasi_rows": 9
+      },
+      {
+        "nama": "Arsiparis Ahli Pertama",
+        "kuota": 18,
+        "formasi_rows": 16
+      },
+      {
+        "nama": "Statistisi Ahli Pertama",
+        "kuota": 15,
+        "formasi_rows": 10
+      },
+      {
+        "nama": "Pranata Komputer Terampil",
+        "kuota": 13,
+        "formasi_rows": 13
+      },
+      {
+        "nama": "Penata Laksana Barang Terampil",
+        "kuota": 13,
+        "formasi_rows": 5
+      },
+      {
+        "nama": "Analis Anggaran Ahli Pertama",
+        "kuota": 12,
+        "formasi_rows": 7
+      },
+      {
+        "nama": "Analis Hukum Ahli Pertama",
+        "kuota": 11,
+        "formasi_rows": 3
+      },
+      {
+        "nama": "Analis Sumber Daya Manusia Aparatur Ahli Pertama",
+        "kuota": 9,
+        "formasi_rows": 5
+      },
+      {
+        "nama": "Penyuluh Hukum Ahli Pertama",
+        "kuota": 9,
+        "formasi_rows": 2
+      }
+    ],
+    "unique_jabatan_count": 33,
+    "top_lokasi": [
+      {
+        "lokasi": "Kementerian Koperasi",
+        "kuota": 986
+      }
+    ],
+    "penghasilan_min": 4977040,
+    "penghasilan_max": 8307800,
+    "usia_min": 18,
+    "usia_max": 40,
+    "disabilitas_kuota": 20,
+    "butuh_str_rows": 5,
+    "sample_persyaratan": [
+      "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+      "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+      "<b>Bukti predikat lulusan terbaik (cum laude)</b>; dan <b>Bukti akreditasi</b> perguruan tinggi <b>dan</b> program studi masing-masing <b>A/Unggul</b> pada saat tanggal kelulusan dari PDDikti/BAN-PT/LAM. Seluruh dokumen digabung dalam 1 (satu) file pdf.",
+      "Akta Kelahiran atau Surat Keterangan Lahir.",
+      "Surat keterangan dari Kepala Desa/Kepala Suku yang menyatakan bahwa Pelamar asli Papua."
+    ]
+  },
+  {
+    "nama": "Badan Pemeriksa Keuangan",
+    "slug": "badan-pemeriksa-keuangan",
+    "in_sscasn": true,
+    "total_formasi": 51,
+    "total_kuota": 952,
+    "jenis_formasi": {
+      "UMUM": 920,
+      "PUTRA/PUTRI PAPUA": 12,
+      "PENYANDANG DISABILITAS": 20
+    },
+    "group_pendidikan": {
+      "S-1/Sarjana": 640,
+      "Diploma IV": 202,
+      "Diploma III/Sarjana Muda": 312
+    },
+    "top_jabatan": [
+      {
+        "nama": "Pemeriksa Ahli Pertama",
+        "kuota": 570,
+        "formasi_rows": 24
+      },
+      {
+        "nama": "PENGOLAH DATA DAN INFORMASI",
+        "kuota": 299,
+        "formasi_rows": 9
+      },
+      {
+        "nama": "Pranata Hubungan Masyarakat Ahli Pertama",
+        "kuota": 18,
+        "formasi_rows": 2
+      },
+      {
+        "nama": "Analis Kebijakan Ahli Pertama",
+        "kuota": 10,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Analis Pengelolaan Keuangan APBN Ahli Pertama",
+        "kuota": 9,
+        "formasi_rows": 2
+      },
+      {
+        "nama": "Pranata Komputer Ahli Pertama",
+        "kuota": 9,
+        "formasi_rows": 2
+      },
+      {
+        "nama": "Analis Hukum Ahli Pertama",
+        "kuota": 9,
+        "formasi_rows": 2
+      },
+      {
+        "nama": "Pengelola Pengadaan Barang/Jasa Ahli Pertama",
+        "kuota": 7,
+        "formasi_rows": 3
+      },
+      {
+        "nama": "Pranata Keuangan APBN Terampil",
+        "kuota": 6,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Pranata Komputer Terampil",
+        "kuota": 5,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Analis Kerja Sama Ahli Pertama",
+        "kuota": 5,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "PENGELOLA KEPROTOKOLAN",
+        "kuota": 2,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Perancang Peraturan Perundang-undangan Ahli Pertama",
+        "kuota": 2,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Asesor Sumber Daya Manusia Aparatur Ahli Pertama",
+        "kuota": 1,
+        "formasi_rows": 1
+      }
+    ],
+    "unique_jabatan_count": 14,
+    "top_lokasi": [
+      {
+        "lokasi": "Regional Jawa",
+        "kuota": 544
+      },
+      {
+        "lokasi": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+        "kuota": 277
+      },
+      {
+        "lokasi": "Regional Sumatera",
+        "kuota": 73
+      },
+      {
+        "lokasi": "Regional Kalimantan",
+        "kuota": 46
+      },
+      {
+        "lokasi": "Badan Pemeriksa Keuangan",
+        "kuota": 12
+      }
+    ],
+    "penghasilan_min": 13000000,
+    "penghasilan_max": 19000000,
+    "usia_min": 18,
+    "usia_max": 35,
+    "disabilitas_kuota": 20,
+    "butuh_str_rows": 0,
+    "sample_persyaratan": [
+      "Surat pernyataan bermeterai yang menerangkan bahwa pelamar bebas dari permasalahan hukum, kondisi kesehatan, serta kesediaan tidak mengajukan mutasi.",
+      "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+      "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+      "Akta Kelahiran atau Surat Keterangan Lahir.",
+      "Surat keterangan dari Kepala Desa/Kepala Suku yang menyatakan bahwa Pelamar asli Papua."
+    ]
+  },
+  {
+    "nama": "Kepolisian Negara",
+    "slug": "kepolisian-negara",
+    "in_sscasn": true,
+    "total_formasi": 633,
+    "total_kuota": 750,
+    "jenis_formasi": {
+      "UMUM": 722,
+      "PENYANDANG DISABILITAS": 15,
+      "LULUSAN TERBAIK": 9,
+      "PUTRA/PUTRI PAPUA": 4
+    },
+    "group_pendidikan": {
+      "Diploma IV": 169,
+      "S-1/Sarjana": 286,
+      "Profesi": 138,
+      "Diploma III/Sarjana Muda": 301,
+      "S-2": 18,
+      "S-3/Doktor": 8
+    },
+    "top_jabatan": [
+      {
+        "nama": "Pranata Komputer Terampil",
+        "kuota": 234,
+        "formasi_rows": 184
+      },
+      {
+        "nama": "Analis Keuangan Pusat dan Daerah Ahli Pertama",
+        "kuota": 70,
+        "formasi_rows": 67
+      },
+      {
+        "nama": "Pranata Komputer Ahli Pertama",
+        "kuota": 63,
+        "formasi_rows": 61
+      },
+      {
+        "nama": "Dokter Ahli Pertama",
+        "kuota": 56,
+        "formasi_rows": 40
+      },
+      {
+        "nama": "Perawat Terampil",
+        "kuota": 43,
+        "formasi_rows": 29
+      },
+      {
+        "nama": "Apoteker Ahli Pertama",
+        "kuota": 35,
+        "formasi_rows": 32
+      },
+      {
+        "nama": "Analis Hukum Ahli Pertama",
+        "kuota": 34,
+        "formasi_rows": 30
+      },
+      {
+        "nama": "Dokter Gigi Ahli Pertama",
+        "kuota": 31,
+        "formasi_rows": 30
+      },
+      {
+        "nama": "Analis Sumber Daya Manusia Aparatur Ahli Pertama",
+        "kuota": 23,
+        "formasi_rows": 20
+      },
+      {
+        "nama": "Perencana Ahli Pertama",
+        "kuota": 16,
+        "formasi_rows": 13
+      },
+      {
+        "nama": "Dosen Asisten Ahli",
+        "kuota": 16,
+        "formasi_rows": 16
+      },
+      {
+        "nama": "Perawat Ahli Pertama",
+        "kuota": 15,
+        "formasi_rows": 7
+      },
+      {
+        "nama": "Asesor Sumber Daya Manusia Aparatur Ahli Pertama",
+        "kuota": 13,
+        "formasi_rows": 12
+      },
+      {
+        "nama": "Analis Anggaran Ahli Pertama",
+        "kuota": 12,
+        "formasi_rows": 12
+      },
+      {
+        "nama": "Instruktur Ahli Pertama",
+        "kuota": 12,
+        "formasi_rows": 11
+      }
+    ],
+    "unique_jabatan_count": 40,
+    "top_lokasi": [
+      {
+        "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA",
+        "kuota": 750
+      }
+    ],
+    "penghasilan_min": 5500000,
+    "penghasilan_max": 7500000,
+    "usia_min": 18,
+    "usia_max": 40,
+    "disabilitas_kuota": 15,
+    "butuh_str_rows": 147,
+    "sample_persyaratan": [
+      "SURAT KETERANGAN CATATAN KEPOLISIAN (SKCK) YANG MENYATAKAN PELAMAR BERKELAKUAN BAIK",
+      "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+      "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+      "<b>Bukti predikat lulusan terbaik (cum laude)</b>; dan <b>Bukti akreditasi</b> perguruan tinggi <b>dan</b> program studi masing-masing <b>A/Unggul</b> pada saat tanggal kelulusan dari PDDikti/BAN-PT/LAM. Seluruh dokumen digabung dalam 1 (satu) file pdf.",
+      "Akta Kelahiran atau Surat Keterangan Lahir.",
+      "Surat keterangan dari Kepala Desa/Kepala Suku yang menyatakan bahwa Pelamar asli Papua.",
+      "SERTIFIKAT BAHASA SPANYOL",
+      "SERTIFIKAT BAHASA PRANCIS"
+    ]
+  },
+  {
+    "nama": "Badan Intelijen Negara",
+    "slug": "badan-intelijen-negara",
+    "in_sscasn": true,
+    "total_formasi": 202,
+    "total_kuota": 300,
+    "jenis_formasi": {
+      "UMUM": 300
+    },
+    "group_pendidikan": {
+      "SLTA": 50,
+      "S-1/Sarjana": 127,
+      "Diploma IV": 39,
+      "Diploma III/Sarjana Muda": 97,
+      "SLTA Kejuruan": 11,
+      "S-2": 11,
+      "Profesi": 8
+    },
+    "top_jabatan": [
+      {
+        "nama": "PENELAAH TEKNIS INTELIJEN",
+        "kuota": 116,
+        "formasi_rows": 95
+      },
+      {
+        "nama": "PENGELOLA ADMINISTRASI INTELIJEN",
+        "kuota": 65,
+        "formasi_rows": 37
+      },
+      {
+        "nama": "Asisten Agen Intelijen Terampil",
+        "kuota": 39,
+        "formasi_rows": 10
+      },
+      {
+        "nama": "PENGOLAH DATA INTELIJEN",
+        "kuota": 36,
+        "formasi_rows": 26
+      },
+      {
+        "nama": "Asisten Penata Kelola Intelijen Terampil",
+        "kuota": 14,
+        "formasi_rows": 11
+      },
+      {
+        "nama": "Penata Kelola Intelijen Ahli Pertama",
+        "kuota": 13,
+        "formasi_rows": 12
+      },
+      {
+        "nama": "Agen Intelijen Ahli Pertama",
+        "kuota": 4,
+        "formasi_rows": 3
+      },
+      {
+        "nama": "Analis Intelijen Ahli Pertama",
+        "kuota": 3,
+        "formasi_rows": 3
+      },
+      {
+        "nama": "Pengembang Sistem Intelijen Ahli Pertama",
+        "kuota": 3,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Dokter Ahli Pertama - Dokter (Umum)",
+        "kuota": 3,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Perawat Ahli Pertama",
+        "kuota": 2,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Perawat Terampil",
+        "kuota": 1,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Bidan Ahli Pertama",
+        "kuota": 1,
+        "formasi_rows": 1
+      }
+    ],
+    "unique_jabatan_count": 13,
+    "top_lokasi": [
+      {
+        "lokasi": "BADAN INTELIJEN NEGARA",
+        "kuota": 238
+      },
+      {
+        "lokasi": "PENGELOLA ADMINISTRASI INTELIJEN PADA DEPUTI BIDANG KOMUNIKASI DAN INFORMASI",
+        "kuota": 6
+      },
+      {
+        "lokasi": "PENGELOLA ADMINISTRASI INTELIJEN PADA DEPUTI BIDANG INTELIJEN SIBER",
+        "kuota": 6
+      },
+      {
+        "lokasi": "PENGELOLA ADMINISTRASI INTELIJEN PADA DEPUTI BIDANG INTELIJEN LUAR NEGERI",
+        "kuota": 5
+      },
+      {
+        "lokasi": "ASISTEN AGEN INTELIJEN TERAMPIL PADA DEPUTI BIDANG INTELIJEN DALAM NEGERI - 1",
+        "kuota": 5
+      },
+      {
+        "lokasi": "PENELAAH TEKNIS INTELIJEN PADA BIRO UMUM",
+        "kuota": 5
+      },
+      {
+        "lokasi": "PENGELOLA ADMINISTRASI INTELIJEN PADA BIRO UMUM",
+        "kuota": 4
+      },
+      {
+        "lokasi": "PENGOLAH DATA INTELIJEN PADA DEPUTI BIDANG INTELIJEN PENGAMANAN APARATUR",
+        "kuota": 4
+      },
+      {
+        "lokasi": "PENGOLAH DATA INTELIJEN PADA DEPUTI BIDANG INTELIJEN EKONOMI",
+        "kuota": 3
+      },
+      {
+        "lokasi": "PENELAAH TEKNIS INTELIJEN PADA DEPUTI BIDANG KONTRA INTELIJEN",
+        "kuota": 2
+      },
+      {
+        "lokasi": "PENELAAH TEKNIS INTELIJEN PADA DEPUTI BIDANG INTELIJEN EKONOMI",
+        "kuota": 2
+      },
+      {
+        "lokasi": "PENELAAH TEKNIS INTELIJEN PADA DEPUTI BIDANG ANALISIS DAN PRODUKSI INTELIJEN",
+        "kuota": 2
+      },
+      {
+        "lokasi": "ASISTEN PENATA KELOLA INTELIJEN TERAMPIL PADA BIRO PERENCANAAN DAN KEUANGAN",
+        "kuota": 2
+      },
+      {
+        "lokasi": "ASISTEN AGEN INTELIJEN TERAMPIL PADA DEPUTI BIDANG INTELIJEN DALAM NEGERI - 2",
+        "kuota": 2
+      },
+      {
+        "lokasi": "PENGOLAH DATA INTELIJEN PADA DEPUTI BIDANG KOMUNIKASI DAN INFORMASI - 1",
+        "kuota": 2
+      }
+    ],
+    "penghasilan_min": 4500000,
+    "penghasilan_max": 6500000,
+    "usia_min": 18,
+    "usia_max": 35,
+    "disabilitas_kuota": 0,
+    "butuh_str_rows": 4,
+    "sample_persyaratan": [
+      "Pas Foto",
+      "Kartu Tanda Penduduk (KTP)",
+      "Ijazah Asli & Persyaratan Khusus",
+      "Surat Akreditasi Perguruan Tinggi dan atau Program Studi",
+      "Surat Keterangan Belum Pernah Menikah",
+      "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+      "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;"
+    ]
+  },
+  {
+    "nama": "Kementerian Luar Negeri",
+    "slug": "kementerian-luar-negeri",
+    "in_sscasn": true,
+    "total_formasi": 24,
+    "total_kuota": 285,
+    "jenis_formasi": {
+      "UMUM": 273,
+      "PUTRA/PUTRI PAPUA": 6,
+      "PENYANDANG DISABILITAS": 6
+    },
+    "group_pendidikan": {
+      "S-1/Sarjana": 256,
+      "Profesi": 2,
+      "Diploma IV": 6,
+      "Diploma III/Sarjana Muda": 26
+    },
+    "top_jabatan": [
+      {
+        "nama": "Diplomat Ahli Pertama",
+        "kuota": 120,
+        "formasi_rows": 10
+      },
+      {
+        "nama": "Pranata Informasi Diplomatik Ahli Pertama",
+        "kuota": 40,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Penata Kanselerai Ahli Pertama",
+        "kuota": 40,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "PENGOLAH DATA DAN INFORMASI",
+        "kuota": 25,
+        "formasi_rows": 2
+      },
+      {
+        "nama": "Auditor Ahli Pertama",
+        "kuota": 16,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Perencana Ahli Pertama",
+        "kuota": 10,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Analis Sumber Daya Manusia Aparatur Ahli Pertama",
+        "kuota": 10,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Analis Pengembangan Kompetensi ASN Ahli Pertama",
+        "kuota": 8,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Pengelola Pengadaan Barang/Jasa Ahli Pertama",
+        "kuota": 5,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Arsiparis Ahli Pertama",
+        "kuota": 5,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Dokter Ahli Pertama",
+        "kuota": 2,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Perancang Peraturan Perundang-undangan Ahli Pertama",
+        "kuota": 2,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Terapis Gigi dan Mulut Ahli Pertama",
+        "kuota": 1,
+        "formasi_rows": 1
+      },
+      {
+        "nama": "Asisten Apoteker Terampil",
+        "kuota": 1,
+        "formasi_rows": 1
+      }
+    ],
+    "unique_jabatan_count": 14,
+    "top_lokasi": [
+      {
+        "lokasi": "KEMENTERIAN LUAR NEGERI",
+        "kuota": 285
+      }
+    ],
+    "penghasilan_min": 5000000,
+    "penghasilan_max": 10000000,
+    "usia_min": 18,
+    "usia_max": 35,
+    "disabilitas_kuota": 6,
+    "butuh_str_rows": 3,
+    "sample_persyaratan": [
+      "Hasil pindai dokumen asli Sertifikat TOEFL PBT (Paper Based Test)/ TOEFL Prediction/ TOEFL ITP (Institutional Testing Program)/ EPT (English Proficency Test)/TOEFL IBT (Internet Based Test)/ TOEFL CBT (Computer Based Test)/ TOEIC/ IELTS dan/atau hasil Tes Kemampuan Bahasa Asing lainnya",
+      "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+      "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+      "Hasil pindai Daftar Riwayat Hidup (DRH) terakhir sesuai dengan format yang telah disediakan, diketik menggunakan komputer dan ditandatangani. Format DRH dapat diunduh melalui laman e-CASN Kementerian Luar Negeri",
+      "Akta Kelahiran atau Surat Keterangan Lahir.",
+      "Surat keterangan dari Kepala Desa/Kepala Suku yang menyatakan bahwa Pelamar asli Papua."
+    ]
+  },
+  {
+    "nama": "Badan Siber dan Sandi Negara",
+    "slug": "badan-siber-dan-sandi-negara",
+    "in_sscasn": true,
+    "total_formasi": 2,
+    "total_kuota": 200,
+    "jenis_formasi": {
+      "UMUM": 196,
+      "PENYANDANG DISABILITAS": 4
+    },
+    "group_pendidikan": {
+      "SLTA": 200,
+      "SLTA Kejuruan": 200
+    },
+    "top_jabatan": [
+      {
+        "nama": "PENGADMINISTRASI PERKANTORAN",
+        "kuota": 200,
+        "formasi_rows": 2
+      }
+    ],
+    "unique_jabatan_count": 1,
+    "top_lokasi": [
+      {
+        "lokasi": "Badan Siber dan Sandi Negara (BSSN)",
+        "kuota": 200
+      }
+    ],
+    "penghasilan_min": 5100000,
+    "penghasilan_max": 5800000,
+    "usia_min": 18,
+    "usia_max": 35,
+    "disabilitas_kuota": 4,
+    "butuh_str_rows": 0,
+    "sample_persyaratan": [
+      "Surat Keterangan Tidak Buta Warna",
+      "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+      "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+      "Scan Rapor Asli"
+    ]
+  }
+]

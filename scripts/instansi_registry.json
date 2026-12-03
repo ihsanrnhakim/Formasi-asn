@@ -1,0 +1,258 @@
+[
+  {
+    "nama": "Kementerian Kesehatan",
+    "kategori": "Kementerian",
+    "urls": ["https://casn.kemkes.go.id/", "https://www.kemkes.go.id/"]
+  },
+  {
+    "nama": "Kementerian Kehutanan",
+    "kategori": "Kementerian",
+    "urls": ["https://casn.kehutanan.go.id/", "https://www.kehutanan.go.id/"]
+  },
+  {
+    "nama": "Kementerian Agama",
+    "kategori": "Kementerian",
+    "urls": ["https://casn.kemenag.go.id/", "https://kemenag.go.id/"]
+  },
+  {
+    "nama": "Kementerian Pendidikan Dasar dan Menengah",
+    "kategori": "Kementerian",
+    "urls": ["https://casn.kemendikdasmen.go.id/", "https://kemendikdasmen.go.id/"]
+  },
+  {
+    "nama": "Kementerian Pertanian",
+    "kategori": "Kementerian",
+    "urls": ["https://casn.pertanian.go.id/", "https://www.pertanian.go.id/"]
+  },
+  {
+    "nama": "Kepolisian Negara",
+    "kategori": "Lembaga",
+    "urls": ["https://cpns.polri.go.id/", "https://penerimaan.polri.go.id/"]
+  },
+  {
+    "nama": "Kementerian Kelautan dan Perikanan",
+    "kategori": "Kementerian",
+    "urls": ["https://ropeg.kkp.go.id/", "https://kkp.go.id/"]
+  },
+  {
+    "nama": "Badan Gizi Nasional",
+    "kategori": "Lembaga",
+    "urls": ["https://www.bgn.go.id/"]
+  },
+  {
+    "nama": "Kementerian Koperasi",
+    "kategori": "Kementerian",
+    "urls": ["https://kemenkop.go.id/"]
+  },
+  {
+    "nama": "Kementerian Imigrasi dan Pemasyarakatan",
+    "kategori": "Kementerian",
+    "urls": ["https://kemenimipas.go.id/", "https://casn.kemenkumham.go.id/"]
+  },
+  {
+    "nama": "Badan Intelijen Negara",
+    "kategori": "Lembaga",
+    "urls": ["https://www.bin.go.id/"]
+  },
+  {
+    "nama": "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional",
+    "kategori": "Kementerian/Lembaga",
+    "urls": ["https://www.bkkbn.go.id/"]
+  },
+  {
+    "nama": "Kementerian Keuangan",
+    "kategori": "Kementerian",
+    "urls": ["https://rekrutmen.kemenkeu.go.id/", "https://www.kemenkeu.go.id/"]
+  },
+  {
+    "nama": "Badan Pusat Statistik",
+    "kategori": "Lembaga",
+    "urls": ["https://casn.bps.go.id/", "https://www.bps.go.id/"]
+  },
+  {
+    "nama": "Kementerian Hukum",
+    "kategori": "Kementerian",
+    "urls": ["https://casn.kemenkum.go.id/", "https://kemenkum.go.id/"]
+  },
+  {
+    "nama": "Badan Pemeriksa Keuangan",
+    "kategori": "Lembaga",
+    "urls": ["https://rekrutmen.bpk.go.id/", "https://www.bpk.go.id/"]
+  },
+  {
+    "nama": "Kejaksaan Republik Indonesia",
+    "kategori": "Lembaga",
+    "urls": ["https://biropeg.kejaksaan.go.id/", "https://rekrutmen.kejaksaan.go.id/"]
+  },
+  {
+    "nama": "Badan Pengawasan Keuangan dan Pembangunan",
+    "kategori": "Lembaga",
+    "urls": ["https://www.bpkp.go.id/"]
+  },
+  {
+    "nama": "Kementerian Luar Negeri",
+    "kategori": "Kementerian",
+    "urls": ["https://e-casn.kemlu.go.id/", "https://kemlu.go.id/"]
+  },
+  {
+    "nama": "Mahkamah Agung RI",
+    "kategori": "Lembaga",
+    "urls": ["https://rekrutmen.mahkamahagung.go.id/", "https://www.mahkamahagung.go.id/"]
+  },
+  {
+    "nama": "Kementerian Hak Asasi Manusia",
+    "kategori": "Kementerian",
+    "urls": ["https://kemenham.go.id/"]
+  },
+  {
+    "nama": "Badan Siber dan Sandi Negara",
+    "kategori": "Lembaga",
+    "urls": ["https://www.bssn.go.id/"]
+  },
+  {
+    "nama": "Badan Kepegawaian Negara (BKN)",
+    "kategori": "Lembaga",
+    "urls": ["https://www.bkn.go.id/"]
+  },
+  {
+    "nama": "Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi (PANRB)",
+    "kategori": "Kementerian",
+    "urls": ["https://www.menpan.go.id/"]
+  },
+  {
+    "nama": "Kementerian Komunikasi dan Digital (Komdigi)",
+    "kategori": "Kementerian",
+    "urls": ["https://casn.komdigi.go.id/", "https://www.komdigi.go.id/"]
+  },
+  {
+    "nama": "Kementerian Perhubungan",
+    "kategori": "Kementerian",
+    "urls": ["https://cpns.dephub.go.id/", "https://dephub.go.id/"]
+  },
+  {
+    "nama": "Kementerian Pekerjaan Umum",
+    "kategori": "Kementerian",
+    "urls": ["https://pu.go.id/"]
+  },
+  {
+    "nama": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+    "kategori": "Kementerian",
+    "urls": ["https://kemdiktisaintek.go.id/"]
+  },
+  {
+    "nama": "Kementerian Energi dan Sumber Daya Mineral (ESDM)",
+    "kategori": "Kementerian",
+    "urls": ["https://casn.esdm.go.id/", "https://www.esdm.go.id/"]
+  },
+  {
+    "nama": "Kementerian Perindustrian",
+    "kategori": "Kementerian",
+    "urls": ["https://rekrutmen.kemenperin.go.id/", "https://kemenperin.go.id/"]
+  },
+  {
+    "nama": "Kementerian Perdagangan",
+    "kategori": "Kementerian",
+    "urls": ["https://rekrutmen.kemendag.go.id/", "https://www.kemendag.go.id/"]
+  },
+  {
+    "nama": "Kementerian Ketenagakerjaan",
+    "kategori": "Kementerian",
+    "urls": ["https://kemnaker.go.id/"]
+  },
+  {
+    "nama": "Kementerian Sosial",
+    "kategori": "Kementerian",
+    "urls": ["https://kemensos.go.id/"]
+  },
+  {
+    "nama": "Kementerian Dalam Negeri",
+    "kategori": "Kementerian",
+    "urls": ["https://infocasn.kemendagri.go.id/", "https://www.kemendagri.go.id/"]
+  },
+  {
+    "nama": "Kementerian Sekretariat Negara",
+    "kategori": "Kementerian",
+    "urls": ["https://www.setneg.go.id/"]
+  },
+  {
+    "nama": "Komisi Pemberantasan Korupsi (KPK)",
+    "kategori": "Lembaga",
+    "urls": ["https://rekrutmen.kpk.go.id/", "https://www.kpk.go.id/"]
+  },
+  {
+    "nama": "Badan Riset dan Inovasi Nasional (BRIN)",
+    "kategori": "Lembaga",
+    "urls": ["https://casn.brin.go.id/", "https://www.brin.go.id/"]
+  },
+  {
+    "nama": "Badan Meteorologi, Klimatologi, dan Geofisika (BMKG)",
+    "kategori": "Lembaga",
+    "urls": ["https://www.bmkg.go.id/"]
+  },
+  {
+    "nama": "Badan Pengawas Obat dan Makanan (BPOM)",
+    "kategori": "Lembaga",
+    "urls": ["https://casn.pom.go.id/", "https://www.pom.go.id/"]
+  },
+  {
+    "nama": "Badan Nasional Pencarian dan Pertolongan (Basarnas)",
+    "kategori": "Lembaga",
+    "urls": ["https://www.basarnas.go.id/"]
+  },
+  {
+    "nama": "Badan Nasional Penanggulangan Bencana (BNPB)",
+    "kategori": "Lembaga",
+    "urls": ["https://www.bnpb.go.id/"]
+  },
+  {
+    "nama": "Kementerian Investasi dan Hilirisasi / BKPM",
+    "kategori": "Kementerian",
+    "urls": ["https://www.bkpm.go.id/"]
+  },
+  {
+    "nama": "Lembaga Administrasi Negara (LAN)",
+    "kategori": "Lembaga",
+    "urls": ["https://lan.go.id/"]
+  },
+  {
+    "nama": "Arsip Nasional Republik Indonesia (ANRI)",
+    "kategori": "Lembaga",
+    "urls": ["https://anri.go.id/"]
+  },
+  {
+    "nama": "Ombudsman Republik Indonesia",
+    "kategori": "Lembaga",
+    "urls": ["https://ombudsman.go.id/"]
+  },
+  {
+    "nama": "Kementerian Pertahanan",
+    "kategori": "Kementerian",
+    "urls": ["https://www.kemhan.go.id/"]
+  },
+  {
+    "nama": "Kementerian Pemuda dan Olahraga",
+    "kategori": "Kementerian",
+    "urls": ["https://www.kemenpora.go.id/"]
+  },
+  {
+    "nama": "Pemerintah Provinsi DKI Jakarta",
+    "kategori": "Pemda",
+    "urls": ["https://bkddki.jakarta.go.id/"]
+  },
+  {
+    "nama": "Pemerintah Provinsi Jawa Barat",
+    "kategori": "Pemda",
+    "urls": ["https://bkd.jabarprov.go.id/"]
+  },
+  {
+    "nama": "Pemerintah Provinsi Jawa Timur",
+    "kategori": "Pemda",
+    "urls": ["https://bkd.jatimprov.go.id/"]
+  },
+  {
+    "nama": "Pemerintah Provinsi Jawa Tengah",
+    "kategori": "Pemda",
+    "urls": ["https://bkd.jatengprov.go.id/"]
+  }
+]
+
