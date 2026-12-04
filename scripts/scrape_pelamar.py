@@ -7,11 +7,17 @@ from datetime import datetime, timezone
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(BASE_DIR, "data")
 
-TAG_URL = "https://www.cnbcindonesia.com/tag/cpns-2026"
+EDUINSIGHTS_URL = "https://eduinsights.id/cara-melihat-jumlah-pelamar-dan-submit-cpns-2026-per-instansi/"
+CNBC_TAG_URL = "https://www.cnbcindonesia.com/tag/cpns-2026"
 FALLBACK_ARTICLE_URL = "https://www.cnbcindonesia.com/news/20261201164912-4-790195/297061-orang-sudah-daftar-cpns-2026-terbanyak-di-instansi-ini"
 HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
 
-# Verified BKN official snapshot per 1 Desember 2026 (from BKN via CNBC Indonesia)
+NAME_ALIASES = {
+    "kementerian kependudukan dan pembangunan keluarga/bkkbn": "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional",
+    "kepolisian negara republik indonesia (polri)": "Kepolisian Negara",
+}
+
+# Verified BKN official snapshot per 1 Desember 2026 (fallback baseline)
 VERIFIED_SNAPSHOT = {
     "Kementerian Kehutanan": {"pelamar": 54657, "submit": 13281},
     "Kementerian Hukum": {"pelamar": 46526, "submit": 14292},
@@ -46,22 +52,49 @@ def fetch_text(url: str) -> str:
     return urllib.request.urlopen(req, timeout=15).read().decode("utf-8", errors="replace")
 
 
-def discover_candidate_urls() -> list[str]:
+def normalize_name(name: str) -> str:
+    low = name.strip().lower()
+    return NAME_ALIASES.get(low, name.strip())
+
+
+def parse_eduinsights():
+    html = fetch_text(EDUINSIGHTS_URL)
+    m_date = re.search(r'"dateModified"\s*:\s*"(\d{4}-\d{2}-\d{2})', html) or re.search(
+        r'"datePublished"\s*:\s*"(\d{4}-\d{2}-\d{2})', html
+    )
+    pub_date = m_date.group(1) if m_date else datetime.now(timezone.utc).strftime("%Y-%m-%d")
+
+    parsed = {}
+    for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", html, re.S):
+        cols = [
+            re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", td)).strip()
+            for td in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", tr, re.S)
+        ]
+        if len(cols) == 4 and cols[0].isdigit():
+            inst_name = normalize_name(cols[1])
+            pel_s = re.sub(r"[^\d]", "", cols[2])
+            sub_s = re.sub(r"[^\d]", "", cols[3])
+            if pel_s and sub_s:
+                parsed[inst_name] = {"pelamar": int(pel_s), "submit": int(sub_s)}
+    return pub_date, parsed
+
+
+def discover_cnbc_urls() -> list[str]:
     candidates = []
     try:
-        html = fetch_text(TAG_URL)
+        html = fetch_text(CNBC_TAG_URL)
         links = re.findall(r"https://www\.cnbcindonesia\.com/news/\d+-[0-9-]+/[a-z0-9-]+", html)
         for u in links:
             if u not in candidates and any(k in u for k in ("pelamar", "daftar", "submit", "instansi", "sepi", "terbanyak")):
                 candidates.append(u)
     except Exception as e:
-        print(f"Tag discovery warning: {e}")
+        print(f"CNBC tag discovery warning: {e}")
     if FALLBACK_ARTICLE_URL not in candidates:
         candidates.append(FALLBACK_ARTICLE_URL)
-    return candidates[:10]
+    return candidates[:8]
 
 
-def parse_article(url: str):
+def parse_cnbc_article(url: str):
     html = fetch_text(url)
     m_date = re.search(r'"datePublished"\s*:\s*"(\d{4}-\d{2}-\d{2})', html)
     pub_date = m_date.group(1) if m_date else datetime.now(timezone.utc).strftime("%Y-%m-%d")
@@ -74,7 +107,7 @@ def parse_article(url: str):
     parsed = {}
     for i, line in enumerate(lines):
         if line.startswith("Jumlah Pelamar:") and i > 0 and i + 1 < len(lines):
-            inst_name = lines[i - 1]
+            inst_name = normalize_name(lines[i - 1])
             m_pel = re.search(r"Jumlah Pelamar:\s*([\d.]+)", line)
             m_sub = re.search(r"Jumlah Submit:\s*([\d.]+)", lines[i + 1])
             if m_pel and m_sub:
@@ -90,6 +123,7 @@ def main():
     prev_map = {}
     prev_as_of = "2026-12-01"
     prev_url = FALLBACK_ARTICLE_URL
+    prev_label = "Statistik Resmi BKN (via CNBC Indonesia)"
 
     if os.path.exists(out_path):
         try:
@@ -99,22 +133,42 @@ def main():
                 prev_map = prev.get("per_instansi", {})
                 prev_as_of = prev.get("as_of", prev_as_of)
                 prev_url = prev.get("source_url", prev_url)
+                prev_label = prev.get("source_label", prev_label)
         except Exception:
             pass
 
     best_parsed = {}
+    best_total = 0
     best_url = prev_url
     best_date = prev_as_of
+    best_label = prev_label
 
-    for url in discover_candidate_urls():
+    # 1. Check Eduinsights BKN tracker table
+    try:
+        ed_date, ed_parsed = parse_eduinsights()
+        ed_total = sum(v["pelamar"] for v in ed_parsed.values())
+        print(f"Checked Eduinsights -> {len(ed_parsed)} instansi, {ed_total} pelamar ({ed_date})")
+        if len(ed_parsed) >= 18 and ed_total > best_total:
+            best_parsed = ed_parsed
+            best_total = ed_total
+            best_url = EDUINSIGHTS_URL
+            best_date = ed_date
+            best_label = "Statistik Resmi BKN (via Eduinsights)"
+    except Exception as e:
+        print(f"Eduinsights warning: {e}")
+
+    # 2. Check CNBC Indonesia CPNS-2026 articles
+    for url in discover_cnbc_urls():
         try:
-            pub_date, parsed = parse_article(url)
+            pub_date, parsed = parse_cnbc_article(url)
             total_found = sum(v["pelamar"] for v in parsed.values())
-            print(f"Checked {url.split('/')[-1][:45]} -> {len(parsed)} instansi, {total_found} pelamar ({pub_date})")
-            if len(parsed) >= 18 and total_found >= sum(v["pelamar"] for v in best_parsed.values()):
+            print(f"Checked CNBC {url.split('/')[-1][:40]} -> {len(parsed)} instansi, {total_found} pelamar ({pub_date})")
+            if len(parsed) >= 18 and total_found > best_total:
                 best_parsed = parsed
+                best_total = total_found
                 best_url = url
                 best_date = pub_date
+                best_label = "Statistik Resmi BKN (via CNBC Indonesia)"
                 break
         except Exception as e:
             print(f"Skip {url}: {e}")
@@ -129,18 +183,18 @@ def main():
     total_pelamar = sum(v["pelamar"] for v in final_map.values())
     total_submit = sum(v["submit"] for v in final_map.values())
 
-    # Guard against accidental regression to older/smaller snapshot
     if prev_total > total_pelamar and len(prev_map) >= 22:
         final_map = prev_map
         total_pelamar = prev_total
         total_submit = sum(v["submit"] for v in final_map.values())
         best_date = prev_as_of
         best_url = prev_url
+        best_label = prev_label
 
     output = {
         "as_of": best_date,
         "scraped_at": datetime.now(timezone.utc).isoformat(),
-        "source_label": "Statistik Resmi BKN (via CNBC Indonesia)",
+        "source_label": best_label,
         "source_url": best_url,
         "granularity_note": "BKN hanya merilis statistik jumlah pelamar & submit per instansi, bukan per formasi/jabatan spesifik.",
         "total_pelamar": total_pelamar,
